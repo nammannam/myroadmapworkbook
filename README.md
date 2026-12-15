@@ -55,3 +55,29 @@ Tổng quan; lộ trình phân nhánh và graph tiên quyết; task checklist v�
 ## Giới hạn hiện tại
 
 Tiến độ lưu trên một trình duyệt và một thiết bị; hãy xuất bản sao lưu trước khi xóa dữ liệu trình duyệt hoặc đổi máy. Các gate là mục tiêu đề xuất từ workbook, chưa phải kết quả thực nghiệm.
+
+## Hướng dẫn học và syllabus P0 (v1.1)
+
+- Mở `#start`: hướng dẫn bắt đầu, hồ sơ học, bản đồ đủ 28 sheet, chú giải và FAQ. Người mới chưa có dữ liệu được mở trang này; người đã có tiến độ vào dashboard như trước.
+- Mở `#overview`: chọn project tập trung; xem task tiếp theo kèm lý do, next action và gate của project. Gợi ý không tự đổi trạng thái hay xác nhận gate.
+- Mở `#paths`: chọn hướng nghề để xem tổ hợp biên soạn, so số task/giờ trước–sau, chọn thay phạm vi hoặc thêm vào phạm vi rồi chủ động áp dụng. Các task ngoài phạm vi vẫn giữ đầy đủ tiến độ khi chọn lại.
+- Mở `#syllabus`: syllabus P0 gồm mục tiêu, đầu vào, 0.1–0.4, mini-lab V4-L01, gate và release. Trong chi tiết mỗi bài có phần học, tự kiểm tra, checklist bàn giao và lỗi thường gặp. Checklist tự đánh giá được lưu riêng, không tự đánh dấu task hoàn thành.
+- Menu được nhóm theo công việc; mobile có danh sách tiên quyết thay graph rộng, nút đóng menu, Escape và điều hướng bàn phím.
+
+`guided-content.mjs` chứa nội dung hướng dẫn bổ sung, nguồn tham khảo và mục đích từng sheet; `guided-ui.mjs` dựng các trang; `learning.mjs` quản lý hồ sơ, tổ hợp hướng nghề, gợi ý và đọc trạng thái tương thích bản cũ. Workbook/JSON nguồn không đổi. Các tổ hợp hướng nghề là đề xuất có thể điều chỉnh, không phải yêu cầu chính thức của MIT/Stanford hay nhà tuyển dụng.
+
+### Bảo toàn tiến độ
+
+Giữ nguyên key `roadmap-studio-v4-progress`, schemaVersion 1, ID task/project và checksum workbook. Đọc trạng thái cũ chỉ bổ sung `learner` khi cần; không đặt lại taskProgress, gateProgress, paperProgress, skillLevels, experiments hoặc settings. Bản sao lưu v1 cũ vẫn nhập được; bản mới chứa cả hồ sơ và checklist. Việc tải bản nâng cấp không tự thay đổi dữ liệu đã lưu. Vẫn cần cùng trình duyệt và domain để đọc tiến độ hiện có.
+
+### Kiểm thử bổ sung
+
+`npm test` và `npm run build` kiểm tra dữ liệu gốc, khả năng đọc/giữ tiến độ v1, preview sáu hướng nghề, đổi phạm vi rồi chọn lại, vòng xuất/nhập và đầy đủ bản đồ 28 sheet/P0.
+
+Kiểm thử trình duyệt dùng Playwright trong context riêng với dữ liệu thử, không đụng tiến độ cá nhân. Cần cài Playwright trong môi trường kiểm thử và Chrome, phục vụ `dist/` bằng HTTP, rồi chạy:
+
+```bash
+TEST_BASE_URL=http://127.0.0.1:4187/ node scripts/browser-smoke.mjs
+```
+
+Nếu Playwright ở môi trường dùng chung, đặt `PLAYWRIGHT_MODULE` tới `playwright/index.mjs`. Có thể đặt `CHROME_PATH` nếu Chrome không ở `/usr/bin/google-chrome`. Script kiểm tra 15 route, reload, profile/checklist, JSON export/import cũ và file sai, preview/apply, tìm thuật ngữ và mobile 390px. Chạy trên bản local vì script tạo trạng thái thử và kiểm tra thao tác ghi.

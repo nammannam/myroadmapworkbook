@@ -11,7 +11,9 @@
 <body>
   <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
   <div class="app-shell">
+    <button id="nav-backdrop" type="button" hidden aria-label="Đóng điều hướng"></button>
     <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <button class="nav-close" id="nav-close" type="button" aria-label="Đóng điều hướng">Đóng</button>
       <a class="brand" href="#overview" aria-label="Roadmap Studio, trang tổng quan">
         <span class="brand-mark" aria-hidden="true">◈</span>
         <span><strong>Roadmap Studio</strong><small>Robotics / Physical AI</small></span>
@@ -29,7 +31,7 @@
         <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="page-name">Tổng quan</strong></div>
         <div class="top-actions">
           <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Tìm trong roadmap</span><input id="global-search" type="search" placeholder="Tìm task, paper, course…" autocomplete="off"><kbd>/</kbd></label>
-          <button class="icon-button" id="export-button" type="button" title="Xuất bản sao lưu JSON" aria-label="Xuất bản sao lưu JSON">⇩</button>
+          <button class="button-quiet backup-action" id="export-button" type="button" title="Xuất bản sao lưu JSON" aria-label="Xuất bản sao lưu JSON">Sao lưu</button><a class="button-quiet help-action" href="#start" aria-label="Hướng dẫn sử dụng">Hướng dẫn</a>
         </div>
       </header>
       <main id="main" tabindex="-1"><div class="loading">Đang nạp 28 sheet của workbook…</div></main>
