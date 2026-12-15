@@ -22,6 +22,8 @@ Build tạo `dist/` để đưa lên static hosting. Không cần dịch vụ ng
 
 ## Đưa lên GitHub Pages
 
+Repository GitHub: [nammannam/myroadmapworkbook](https://github.com/nammannam/myroadmapworkbook).
+
 Repository có workflow `.github/workflows/deploy-pages.yml`. Sau khi đẩy nhánh `main` lên GitHub, vào **Settings → Pages → Build and deployment → Source: GitHub Actions**. Workflow chạy `npm test`, `npm run build`, tải `dist/` và deploy. Có thể chạy lại bằng **Actions → Deploy Roadmap Studio to GitHub Pages → Run workflow**.
 
 Website dùng đường dẫn tương đối và hash route, nên chạy được dưới URL dạng `https://<username>.github.io/<repository>/`. `dist/` được tạo tự động và không cần commit. Nếu tài khoản GitHub Free, repository cần public để dùng Pages.
