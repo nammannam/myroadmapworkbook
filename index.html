@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="LMS cá nhân cho Robotics & Physical AI Portfolio Roadmap v4.">
+  <title>Roadmap Studio · Robotics & Physical AI</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <a class="brand" href="#overview" aria-label="Roadmap Studio, trang tổng quan">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span><strong>Roadmap Studio</strong><small>Robotics / Physical AI</small></span>
+      </a>
+      <div class="side-caption">KHÔNG GIAN HỌC TẬP</div>
+      <nav id="nav"></nav>
+      <div class="sidebar-footer">
+        <div class="source-pill"><span class="pulse-dot"></span> Nguồn dữ liệu: workbook v4</div>
+        <p>Tiến độ chỉ cập nhật khi bạn tự ghi nhận.</p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="menu-button" id="menu-button" type="button" aria-label="Mở điều hướng" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong id="page-name">Tổng quan</strong></div>
+        <div class="top-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Tìm trong roadmap</span><input id="global-search" type="search" placeholder="Tìm task, paper, course…" autocomplete="off"><kbd>/</kbd></label>
+          <button class="icon-button" id="export-button" type="button" title="Xuất bản sao lưu JSON" aria-label="Xuất bản sao lưu JSON">⇩</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"><div class="loading">Đang nạp 28 sheet của workbook…</div></main>
+    </div>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+  <input id="backup-file" class="sr-only" type="file" accept="application/json,.json" aria-label="Nhập bản sao lưu JSON">
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
