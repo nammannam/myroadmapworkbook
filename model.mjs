@@ -57,7 +57,7 @@ export function createModel(book) {
   const olderCourses = records(book,'Khoa hoc').filter(row => /^K\d+/.test(text(value(row,'B')))).map(row => ({
     id:text(value(row,'B')), title:text(value(row,'C')), type:text(value(row,'D')),
     when:text(value(row,'E')), priority:text(value(row,'F')), prerequisite:text(value(row,'G')),
-    section:text(value(row,'H')), caveat:text(value(row,'I')), url:text(value(row,'J')),
+    section:text(value(row,'H')), caveat:text(value(row,'I')), url:row.cells.J?.hyperlink||text(value(row,'J')),
   }));
   const papers = records(book,'V4 Paper').filter(row => /^P\d+/.test(text(value(row,'B')))).map(row => ({
     id:text(value(row,'B')), title:text(value(row,'C')), year:text(value(row,'D')),

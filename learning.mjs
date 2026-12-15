@@ -1,3 +1,4 @@
+import {validateLegacyState} from './legacy-validation.mjs';
 import {allTasks,isSelected,taskState,initialState,totals} from './model.mjs';
 export const STORAGE_KEY='roadmap-studio-v4-progress';
 export const requirements={P0:[],P1:['P0'],P2:['P1'],P3:['P1','P2'],P4:['P0','P2','P3'],P5:['P1'],U0:[],V0:['P4'],U1:['U0','P2']};
@@ -10,6 +11,7 @@ export const careerPresets=[
  {projects:['P0','P2','P5'],labs:['V4-L01','V4-L05','V4-E01'],extras:['EDGE1','EDGE2','EDGE3','EDGE4'],note:'P1 được thêm theo tiên quyết P2 trong workbook. Ghi rõ target PC/cloud nếu chưa có thiết bị edge; IOT/LLM là nhánh chọn thêm.'}
 ];
 export function hydrateState(model,saved){
+ if(saved&&saved.schemaVersion!==1)throw new Error('Phiên bản tiến độ chưa được hỗ trợ. Dữ liệu gốc vẫn được giữ; hãy dùng khôi phục.');
  const base=initialState(model);const old=saved?.schemaVersion===1?saved:{};
  const doing=allTasks(model).find(t=>old.taskProgress?.[t.id]?.status==='doing');
  return {...base,...old,selected:{...base.selected,...old.selected},settings:{...base.settings,...old.settings},learner:{onboarded:false,focus:doing&&model.path.some(p=>p.id===doing.project)?doing.project:'P0',goal:'',background:'',machine:'',budget:'',checklist:{},...old.learner}};
@@ -21,7 +23,7 @@ export function validateBackup(payload,checksum){
  for(const v of Object.values(s.taskProgress))if(!object(v)||!['todo','doing','done'].includes(v.status)||Number(v.actualHours||0)<0||!Number.isFinite(Number(v.actualHours||0)))throw new Error('Trạng thái hoặc giờ thực tế trong bản sao lưu không hợp lệ.');
  for(const key of ['gateProgress','paperProgress','skillLevels','settings','learner'])if(s[key]!==undefined&&!object(s[key]))throw new Error('Cấu trúc bản sao lưu không hợp lệ.');
  if(s.experiments!==undefined&&!Array.isArray(s.experiments))throw new Error('Nhật ký thí nghiệm không hợp lệ.');
- return s;
+ validateLegacyState(s);return s;
 }
 export function presetSelection(model,index,selection,mode='replace'){
  const p=careerPresets[index];if(!p)throw new Error('Hướng nghề không hợp lệ');

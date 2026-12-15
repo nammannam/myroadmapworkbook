@@ -1,85 +1,92 @@
-# Roadmap Studio — Robotics & Physical AI
+# RoadmapWorkbook v5 — Robotics & Physical AI
 
-Website LMS cá nhân từ `Robotics_PhysicalAI_Portfolio_Roadmap_v4.xlsx`. Giao diện tiếng Việt, giữ thuật ngữ kỹ thuật English khi cần. Đây là static site, không cần cài dependency hay backend.
+Personal LMS, Research Workspace và Career Portfolio Manager bằng tiếng Việt. V5 bổ sung 27 capstone theo hướng **simulation-first**, giữ workbook v4, syllabus P0 và các màn hình cũ. Static HTML/CSS/ES modules, không có backend hoặc dependency runtime.
 
-## Chạy tại máy
+Website: [nammannam.github.io/myroadmapworkbook](https://nammannam.github.io/myroadmapworkbook/).
+
+## Chạy và kiểm tra
+
+Cần Node.js 22 và Python 3. Không cần `npm install`.
 
 ```bash
 cd /home/namng/RoadmapWorkbook
 npm run dev
 ```
 
-Mở <http://127.0.0.1:4173>. Không mở trực tiếp `index.html` bằng `file://`, vì trình duyệt cần tải `data/roadmap.json` qua HTTP.
-
-## Kiểm tra và build
+Mở <http://127.0.0.1:4173>. Trình duyệt cần HTTP để tải JSON; không mở bằng `file://`.
 
 ```bash
 npm test
 npm run build
+python3 -m http.server 4188 --bind 127.0.0.1 --directory dist
 ```
 
-Build tạo `dist/` để đưa lên static hosting. Không cần dịch vụ ngoài. Kiểm tra dữ liệu xác nhận 28 sheet, 717 hàng, checksum workbook, các ID task, mặc định 0 công việc hoàn thành và công thức tính giờ theo lựa chọn.
+`dist/` là artifact deploy. Build kiểm tra syntax module, ba bộ test, rồi gắn cùng revision vào CSS/JS và module imports để tránh cache lẫn bản cũ/mới. Build không đọc `docs/`.
 
-## Đưa lên GitHub Pages
+## Bắt đầu học trên v5
 
-Repository GitHub: [nammannam/myroadmapworkbook](https://github.com/nammannam/myroadmapworkbook).
+1. Mở **Bắt đầu** (`#start`) để đọc hướng dẫn, chú giải, hồ sơ và syllabus P0.
+2. Mở **Dữ liệu & thiết lập** (`#settings`) trên đúng Chrome/Edge và domain đã lưu tiến độ. Xuất JSON v4, giữ file, đọc preview và ghi nhận nguồn workbook trước khi chủ động áp dụng migration. Chỉ tải giao diện mới không tự chuyển dữ liệu.
+3. Mở **Learning paths** (`#roadmap`) để so các nhánh và graph prerequisite. Chọn tổ hợp rồi xem preview trong **Kế hoạch** (`#planner`). Kiểm tra scope v4 cũ, CP, work tùy chọn, giờ/tuần, dự phòng và compute trước khi áp dụng.
+4. Mở capstone: **Learn → Build → Research → Eval / gate → Evidence / CV**. Work dùng chung có một record tiến độ; chỉ cộng giờ một lần. Ghi trạng thái, phút thực tế, notes/next action và evidence trong **Học & thực hành** (`#learn`). Blocked/skipped cần lý do, không tính là done.
+5. Ghi paper R1–R6 theo từng assignment, đo và so sánh experiment. Giữ kết quả failed và metric unknown; không nhập số nếu chưa đo.
+6. Review r3 thủ công. Task done không tự thông qua gate. Full cần work/prerequisite, mandatory checks, evidence và benchmark có protocol/version, split, commit, artifact, n/unit. Pilot giữ rõ phạm vi và giới hạn. Không có yêu cầu bắt buộc robot thật.
+7. Trong **Career portfolio**, đối chiếu JD nguồn, chọn 3–5 CP và xuất Markdown CV theo evidence. Planned giữ nhãn DRAFT; pilot và simulation có nhãn riêng. Nguồn JD không xác nhận đang tuyển.
+8. Xuất backup v5 sau mỗi sprint và trước khi đổi máy/trình duyệt. Cùng tài khoản GitHub không đồng bộ tiến độ học.
 
-Repository có workflow `.github/workflows/deploy-pages.yml`. Sau khi đẩy nhánh `main` lên GitHub, vào **Settings → Pages → Build and deployment → Source: GitHub Actions**. Workflow chạy `npm test`, `npm run build`, tải `dist/` và deploy. Có thể chạy lại bằng **Actions → Deploy Roadmap Studio to GitHub Pages → Run workflow**.
+Deep link ví dụ: `#capstones?id=CP19&tab=build`, `#learn?id=legacy%3Awork%3A0.1`, `#capstones?q=CP19`, `#research?id=CP06%3Av4%3Apaper%3AP04`. Filter được giữ trên URL; có thể dùng Back. `/` tập trung tìm kiếm; Escape xóa tìm kiếm hoặc đóng menu/dialog. Graph có danh sách thay thế.
 
-Website dùng đường dẫn tương đối và hash route, nên chạy được dưới URL dạng `https://<username>.github.io/<repository>/`. `dist/` được tạo tự động và không cần commit. Nếu tài khoản GitHub Free, repository cần public để dùng Pages.
+## Bảo toàn dữ liệu, backup và rollback
 
-**Lưu ý khi chuyển từ local:** tiến độ trong `localStorage` tại `127.0.0.1` không tự chuyển sang domain `github.io`. Trước khi đổi, xuất bản sao lưu JSON bằng nút tải; tại Pages, mở “Workbook gốc” → “Nhập bản sao lưu”. GitHub Pages sẽ công khai website và workbook đi kèm theo quyền truy cập của Pages/repository.
+- Key v4 `roadmap-studio-v4-progress` giữ schemaVersion 1. Migration không ghi đè key này và lưu nguyên payload trong `legacyRaw` cùng backup riêng.
+- V5 dùng key pointer `roadmap-studio-v5:active` và snapshots `roadmap-studio-v5:snapshot:*`, schemaVersion 5. Ghi snapshot → đọc lại/validate → chuyển pointer. Lỗi ghi giữ bản cũ. Tab đã cũ bị chặn ghi và yêu cầu reload.
+- Dữ liệu v4 ngoài phạm vi đã chọn, ID chưa map, notes, evidence, giờ, paper, skills, experiments và checklist P0 vẫn được giữ. Không tự chọn 27 CP hoặc đánh dấu hoàn thành.
+- Các màn v4 đọc/sửa hồ sơ legacy trong snapshot khi v5 active. Task chung được nối về work canonical. Scope v4 đổi sau migration cập nhật phần legacy trong plan; CP required vẫn do CP điều khiển.
+- **Xuất backup v5 đầy đủ** gồm curriculum và toàn bộ state. **Xuất lại bản v4 nguyên gốc** là trạng thái trước migration, chưa chứa phần học mới sau đó.
+- Nhập JSON luôn có dry-run, kiểm tra schema/hash/catalog/references và hiển thị xung đột. Mặc định giữ bản hiện tại. Có thể chọn bản nhập cho từng work/nhóm; quyết định work cũng phản ánh trên màn v4. Không cộng số giờ hai bản. Giới hạn 10 MB.
+- **Khôi phục revision** tạo revision mới từ snapshot đã chọn. Giữ baseline migration và các revision gần nhất; đây không thay thế backup tải về.
+- **Trở lại v4 (giữ v5)** trở lại payload v4 gốc. Để tiếp tục v5, mở Settings và khôi phục một snapshot đã giữ. Nếu vừa sửa v4, xuất JSON v4 rồi nhập qua preview để đối chiếu với v5.
+- File lỗi/phiên bản lạ không được thay thế bằng tiến độ trắng. Dữ liệu thô có thể xuất để phục hồi. Không xóa site data để cập nhật ứng dụng.
 
-## Dữ liệu và tiến độ
+Tiến độ nằm trong localStorage theo origin và browser profile. Chrome/Edge, local/Pages và các thiết bị là các kho riêng. Website/GitHub không nhận tiến độ; các file artifact local được lưu như tham chiếu, không tự upload hoặc thực thi.
 
-- `data/Robotics_PhysicalAI_Portfolio_Roadmap_v4.xlsx` là bản workbook nguyên gốc.
-- `data/roadmap.json` giữ tất cả 28 sheet: giá trị, tọa độ ô, công thức, giá trị cache và hyperlink. Màn “Workbook gốc” cho tra cứu; tệp XLSX tải được từ đó.
-- `model.mjs` tạo project, task, mini-lab, course, paper, gate và competency matrix từ JSON. Các ước tính giờ cộng task đã chọn một lần; course không cộng riêng.
-- Trạng thái, lựa chọn nhánh, giờ thực tế, evidence, đánh giá năng lực, paper workflow, experiment và giả định timeline nằm trong `localStorage` của trình duyệt. Ứng dụng không tự đánh dấu hoàn thành.
-- Nút tải ở góc trên xuất bản sao lưu JSON. Màn “Workbook gốc” có nút nhập bản sao lưu. Nhập chỉ nhận bản sao lưu khớp checksum workbook và hỏi trước khi thay thế tiến độ hiện tại.
+## Cấu trúc và nguồn dữ liệu
 
-Để cập nhật dữ liệu từ một workbook XLSX mới, chạy:
+| Thành phần | Trách nhiệm |
+|---|---|
+| `app.js`, `model.mjs` | Shell và tính năng workbook v4 được giữ lại |
+| `guided-*.mjs`, `learning.mjs` | Hướng dẫn workbook, hồ sơ, syllabus P0 |
+| `v5-model.mjs` | Schema, DAG, work union, thời gian, readiness, evidence/gate/CV |
+| `v5-store.mjs`, `legacy-validation.mjs` | Migration, snapshots, concurrency, backup/import validation |
+| `v5-ui.mjs` | Các route và thao tác LMS/research/career v5 |
+| `data/roadmap.json` | Toàn bộ 28 sheet, ô/công thức/hyperlink, dữ liệu v4 nguyên vẹn |
+| `data/source-v4-metadata.json` | Cell type/style/raw XML và merged ranges bổ sung |
+| `data/curriculum-v5.json` | Catalog có cấu trúc: 27 CP, 148 work lá, học liệu, skills, assignments, protocols, gates, JD |
+| `data/Robotics_PhysicalAI_Portfolio_Roadmap_v4.xlsx` | Workbook nguyên gốc, tải được tại Workbook v4 |
 
-```bash
-python3 scripts/import_workbook.py /duong/dan/workbook.xlsx data
-npm test
-npm run build
-```
+Nguồn đang chạy có SHA-256 `4a28c28001d031e1d28fcfa498482ef27dc4230c9e9488b19c475b3a6530fb18`. Spec ghi hash khác; audit đối chiếu giá trị hiển thị đủ 28 sheet với snapshot nhưng chưa khẳng định cùng binary. V5 giữ nguồn thực tế, ghi cả hai hash và hiển thị xác nhận khi migration. Không thay workbook để làm hash khớp.
 
-Importer dùng Python standard library. Nếu workbook thay đổi cấu trúc sheet hoặc cột, hãy cập nhật `model.mjs` và test tương ứng. Sau khi đổi workbook, bản sao lưu tiến độ cũ không tự nhập vào workbook có checksum khác.
+`prepare_v5.py` là công cụ biên soạn từ bộ spec local trong `docs/roadmap_v5/` và nguồn v4; không chạy khi build/deploy. Catalog JSON đã được commit. `docs/` được gitignore theo yêu cầu; giữ bản spec local nếu muốn regenerate. Không cập nhật workbook/catalog trên site đang dùng mà chưa có mapping ID, backup và migration tương ứng.
 
-## Màn hình
+## Kiểm thử
 
-Tổng quan; lộ trình phân nhánh và graph tiên quyết; task checklist và chi tiết milestone; knowledge map; học liệu; paper library và R1–R6; experiment log; competency matrix; benchmark/gate; timeline; tra cứu workbook. Deep link dùng hash URL, ví dụ `#tasks?id=0.1` hoặc `#papers?id=P10`.
+`npm test` chạy các bộ xác minh:
 
-## Giới hạn hiện tại
+- Nguồn v4: 28 sheet, 717 hàng, checksum, ID, 644 giờ mặc định và 772.8 giờ gồm dự phòng.
+- Hướng dẫn v1.1: legacy round-trip, sáu preset preview, lựa chọn phạm vi, hồ sơ/checklist và syllabus P0.
+- V5: 27 CP, reference/DAG, union không trùng, branch độc lập, bỏ/chọn lại giữ tiến độ, trạng thái/giờ, migration opt-in/idempotent, lỗi pointer/quota/concurrent tab, rollback và import round-trip/conflicts.
+- Research assignment độc lập; failed/null metric; không auto-pass/CV; full simulation fixture có review/evidence thực đo thử nghiệm; bảo toàn structured evidence khi sửa hồ sơ v4; từ chối catalog hỏng, URL nguy hiểm, file quá lớn/schema lạ.
 
-Tiến độ lưu trên một trình duyệt và một thiết bị; hãy xuất bản sao lưu trước khi xóa dữ liệu trình duyệt hoặc đổi máy. Các gate là mục tiêu đề xuất từ workbook, chưa phải kết quả thực nghiệm.
+QA trình duyệt dùng dữ liệu TEST ở origin local riêng: migration/reload, import origin trống, nguyên payload v4, rollback, các route cũ/mới, filter/back, graph/list, mobile 390px và dark mode. Không có quyền đọc tiến độ riêng trong Chrome/Edge của người dùng; cần thực hiện bước migration trên chính browser đó.
 
-## Hướng dẫn học và syllabus P0 (v1.1)
+`scripts/browser-smoke.mjs` là script regression v4 tùy chọn, cần Playwright/Chrome riêng; không là dependency build. Chỉ chạy trên local test origin vì script tạo dữ liệu thử.
 
-- Mở `#start`: hướng dẫn bắt đầu, hồ sơ học, bản đồ đủ 28 sheet, chú giải và FAQ. Người mới chưa có dữ liệu được mở trang này; người đã có tiến độ vào dashboard như trước.
-- Mở `#overview`: chọn project tập trung; xem task tiếp theo kèm lý do, next action và gate của project. Gợi ý không tự đổi trạng thái hay xác nhận gate.
-- Mở `#paths`: chọn hướng nghề để xem tổ hợp biên soạn, so số task/giờ trước–sau, chọn thay phạm vi hoặc thêm vào phạm vi rồi chủ động áp dụng. Các task ngoài phạm vi vẫn giữ đầy đủ tiến độ khi chọn lại.
-- Mở `#syllabus`: syllabus P0 gồm mục tiêu, đầu vào, 0.1–0.4, mini-lab V4-L01, gate và release. Trong chi tiết mỗi bài có phần học, tự kiểm tra, checklist bàn giao và lỗi thường gặp. Checklist tự đánh giá được lưu riêng, không tự đánh dấu task hoàn thành.
-- Menu được nhóm theo công việc; mobile có danh sách tiên quyết thay graph rộng, nút đóng menu, Escape và điều hướng bàn phím.
+## Deploy GitHub Pages
 
-`guided-content.mjs` chứa nội dung hướng dẫn bổ sung, nguồn tham khảo và mục đích từng sheet; `guided-ui.mjs` dựng các trang; `learning.mjs` quản lý hồ sơ, tổ hợp hướng nghề, gợi ý và đọc trạng thái tương thích bản cũ. Workbook/JSON nguồn không đổi. Các tổ hợp hướng nghề là đề xuất có thể điều chỉnh, không phải yêu cầu chính thức của MIT/Stanford hay nhà tuyển dụng.
+Repo: [nammannam/myroadmapworkbook](https://github.com/nammannam/myroadmapworkbook). Workflow `.github/workflows/deploy-pages.yml` chạy test/build rồi deploy `dist/` khi push `main`. Pages Source là **GitHub Actions**. Không commit `dist/`, `docs/` hoặc backup tiến độ cá nhân. Website và workbook nguồn trong artifact là public; localStorage không nằm trong artifact.
 
-### Bảo toàn tiến độ
+Sau deploy tải lại tab để nhận HTML mới. Không cần xóa dữ liệu trang web. Giữ nguyên URL Pages để đọc được tiến độ tại origin cũ.
 
-Giữ nguyên key `roadmap-studio-v4-progress`, schemaVersion 1, ID task/project và checksum workbook. Đọc trạng thái cũ chỉ bổ sung `learner` khi cần; không đặt lại taskProgress, gateProgress, paperProgress, skillLevels, experiments hoặc settings. Bản sao lưu v1 cũ vẫn nhập được; bản mới chứa cả hồ sơ và checklist. Việc tải bản nâng cấp không tự thay đổi dữ liệu đã lưu. Vẫn cần cùng trình duyệt và domain để đọc tiến độ hiện có.
+## Giới hạn
 
-### Kiểm thử bổ sung
-
-`npm test` và `npm run build` kiểm tra dữ liệu gốc, khả năng đọc/giữ tiến độ v1, preview sáu hướng nghề, đổi phạm vi rồi chọn lại, vòng xuất/nhập và đầy đủ bản đồ 28 sheet/P0.
-
-Kiểm thử trình duyệt dùng Playwright trong context riêng với dữ liệu thử, không đụng tiến độ cá nhân. Cần cài Playwright trong môi trường kiểm thử và Chrome, phục vụ `dist/` bằng HTTP, rồi chạy:
-
-```bash
-TEST_BASE_URL=http://127.0.0.1:4187/ node scripts/browser-smoke.mjs
-```
-
-Nếu Playwright ở môi trường dùng chung, đặt `PLAYWRIGHT_MODULE` tới `playwright/index.mjs`. Có thể đặt `CHROME_PATH` nếu Chrome không ở `/usr/bin/google-chrome`. Script kiểm tra 15 route, reload, profile/checklist, JSON export/import cũ và file sai, preview/apply, tìm thuật ngữ và mobile 390px. Chạy trên bản local vì script tạo trạng thái thử và kiểm tra thao tác ghi.
-
-Build tự tạo mã phiên bản từ nội dung assets và gắn vào URL CSS/JavaScript cùng mọi module import. Điều này giúp tránh trộn các file cũ/mới từ cache khi cập nhật Pages. Nếu tab đã mở trước khi deploy, tải lại trang để nhận HTML mới; không cần xóa dữ liệu trang web.
+Đánh giá skill/gate/evidence là tự khai và tự kiểm chứng, không phải chứng nhận ngoài. Link course/paper/JD chưa live-verified có nhãn candidate/source-unverified; ngày/trạng thái chưa biết không được suy diễn. Giá GPU và phần ước tính chưa biết hiển thị unknown, không phải chi phí cam kết. Bản này chưa có backend đồng bộ hoặc xác minh file artifact từ xa.
