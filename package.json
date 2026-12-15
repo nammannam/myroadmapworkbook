@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
-    "test": "node scripts/verify.mjs && node scripts/verify-guided.mjs && node scripts/verify-v5.mjs",
-    "build": "node scripts/build.mjs"
+    "test": "node scripts/verify.mjs && node scripts/verify-guided.mjs && node scripts/verify-v5.mjs && node scripts/verify-unified.mjs && python3 scripts/verify-workbook.py",
+    "build": "node scripts/build.mjs",
+    "catalog": "node scripts/consolidate-v5.mjs"
   }
 }

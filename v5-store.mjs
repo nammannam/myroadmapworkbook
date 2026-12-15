@@ -58,11 +58,12 @@ export function mergeImport(current,preview,preferIncoming=false){
 // Resolve displayed decisions first; canonical work records also drive the legacy task screens.
 export function resolveImport(c,current,preview,choices={}){
  const next=mergeImport(current,preview);
+ if(!current){validateState(c,next);return next}
  for(const [i,choice] of Object.entries(choices)){
   if(choice!=='incoming')continue;const conflict=preview.conflicts[Number(i)];check(conflict,'Conflict không tồn tại');
   if(conflict.entity==='work')next.workProgress[conflict.id]=structuredClone(conflict.incoming);
   else next[conflict.entity]=structuredClone(conflict.incoming);
  }
- for(const [id,progress] of Object.entries(next.workProgress))syncLegacyWork(c,next,id,progress);
+ for(const [id,progress] of Object.entries(next.workProgress)){const alias=c.workById.get(id)?.legacyAliases[0],old=alias&&next.legacy.taskProgress[alias],evidence=progress.evidenceIds.map(id=>next.evidence[id]?.url||next.evidence[id]?.localRef).filter(Boolean).join('\n');if(alias&&(!old||old.status!==(progress.status==='unknown'?'todo':progress.status)||String(old.actualHours??'')!==String(progress.actualMinutes===null?'':progress.actualMinutes/60)||(old.note||'')!==progress.notes||(old.evidence||'')!==evidence||(old.blockedReason||'')!==(progress.blockedReason||'')||(old.skippedReason||'')!==(progress.skippedReason||'')))syncLegacyWork(c,next,id,progress);}
  validateState(c,next);return next;
 }

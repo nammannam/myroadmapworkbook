@@ -1,0 +1,3392 @@
+{
+  "version": 5,
+  "title": "Robotics & Physical AI Portfolio Roadmap v5",
+  "fileName": "Robotics_PhysicalAI_Portfolio_Roadmap_v5.xlsx",
+  "curriculumVersion": "v5.0.0",
+  "sourceHash": "4a28c28001d031e1d28fcfa498482ef27dc4230c9e9488b19c475b3a6530fb18",
+  "sheets": [
+    {
+      "name": "Tong quan",
+      "purpose": "Kết quả kế hoạch và cách bắt đầu"
+    },
+    {
+      "name": "Ke hoach",
+      "purpose": "Chọn CP, prerequisite và nhịp học"
+    },
+    {
+      "name": "Capstone",
+      "purpose": "27 sản phẩm portfolio, scope và benchmark"
+    },
+    {
+      "name": "Cong viec",
+      "purpose": "148 work duy nhất, lựa chọn và tiến độ"
+    },
+    {
+      "name": "Thuc hanh",
+      "purpose": "Hướng dẫn, bàn giao và tiêu chí xong"
+    },
+    {
+      "name": "Lo trinh",
+      "purpose": "10 hướng nghề và 9 nhóm chặng"
+    },
+    {
+      "name": "Hoc lieu",
+      "purpose": "Course, docs và paper đã gộp theo nội dung"
+    },
+    {
+      "name": "Nghien cuu",
+      "purpose": "40 assignment paper-to-code độc lập"
+    },
+    {
+      "name": "Thuc nghiem",
+      "purpose": "Mẫu ghi run, baseline và kết quả thực đo"
+    },
+    {
+      "name": "Ky nang",
+      "purpose": "Năng lực, bài bù và evidence"
+    },
+    {
+      "name": "Danh gia",
+      "purpose": "Protocol và 27 gate review"
+    },
+    {
+      "name": "Nghe nghiep",
+      "purpose": "JD tham chiếu và chuẩn bị portfolio"
+    },
+    {
+      "name": "Chuyen sau",
+      "purpose": "Chi tiết mở rộng của các sản phẩm"
+    },
+    {
+      "name": "Kien truc",
+      "purpose": "Module, interface và luồng tích hợp"
+    },
+    {
+      "name": "Quy trinh",
+      "purpose": "Vòng đời project và R1–R6"
+    },
+    {
+      "name": "Huong dan",
+      "purpose": "Cách dùng, thuật ngữ và bảo toàn dữ liệu"
+    }
+  ],
+  "counts": {
+    "capstones": 27,
+    "work": 148,
+    "resources": 47,
+    "resourceRecords": 53,
+    "assignments": 40,
+    "tracks": 10,
+    "skills": 17
+  },
+  "workLabels": {
+    "legacy:work:0.1": "0.1",
+    "legacy:work:0.2": "0.2",
+    "legacy:work:0.3": "0.3",
+    "legacy:work:0.4": "0.4",
+    "legacy:work:1.1": "1.1",
+    "legacy:work:1.2": "1.2",
+    "legacy:work:1.3": "1.3",
+    "legacy:work:1.4": "1.4",
+    "legacy:work:2.1": "2.1",
+    "legacy:work:2.2": "2.2",
+    "legacy:work:2.3": "2.3",
+    "legacy:work:2.4": "2.4",
+    "legacy:work:3.1": "3.1",
+    "legacy:work:3.2": "3.2",
+    "legacy:work:3.3": "3.3",
+    "legacy:work:3.4": "3.4",
+    "legacy:work:4.1": "4.1",
+    "legacy:work:4.2": "4.2",
+    "legacy:work:4.3": "4.3",
+    "legacy:work:4.4": "4.4",
+    "legacy:work:4.5": "4.5",
+    "legacy:work:5.1": "5.1",
+    "legacy:work:5.2": "5.2",
+    "legacy:work:5.3": "5.3",
+    "legacy:work:U0.1": "U0.1",
+    "legacy:work:U0.2": "U0.2",
+    "legacy:work:V0.1": "V0.1",
+    "legacy:work:U1.1": "U1.1",
+    "legacy:work:U1.2": "U1.2",
+    "legacy:work:U1.3": "U1.3",
+    "legacy:work:DOC1": "DOC1",
+    "legacy:work:DOC2": "DOC2",
+    "legacy:work:DOC3": "DOC3",
+    "legacy:work:DOC4": "DOC4",
+    "legacy:work:LLM1": "LLM1",
+    "legacy:work:LLM2": "LLM2",
+    "legacy:work:LLM3": "LLM3",
+    "legacy:work:LLM4": "LLM4",
+    "legacy:work:EDGE1": "EDGE1",
+    "legacy:work:EDGE2": "EDGE2",
+    "legacy:work:EDGE3": "EDGE3",
+    "legacy:work:EDGE4": "EDGE4",
+    "legacy:work:IOT1": "IOT1",
+    "legacy:work:IOT2": "IOT2",
+    "legacy:work:IOT3": "IOT3",
+    "legacy:work:IOT4": "IOT4",
+    "legacy:work:NAV-RL": "NAV-RL",
+    "legacy:work:UAV-RL": "UAV-RL",
+    "legacy:work:W2.1": "W2.1",
+    "legacy:work:W2.2": "W2.2",
+    "legacy:work:W2.3": "W2.3",
+    "legacy:work:V4-L01": "LAB-L01",
+    "legacy:work:V4-L02": "LAB-L02",
+    "legacy:work:V4-L03": "LAB-L03",
+    "legacy:work:V4-L04": "LAB-L04",
+    "legacy:work:V4-L05": "LAB-L05",
+    "legacy:work:V4-L06": "LAB-L06",
+    "legacy:work:V4-L07": "LAB-L07",
+    "legacy:work:V4-L08": "LAB-L08",
+    "legacy:work:V4-L09": "LAB-L09",
+    "legacy:work:V4-L10": "LAB-L10",
+    "legacy:work:V4-L11": "LAB-L11",
+    "legacy:work:V4-L12": "LAB-L12",
+    "legacy:work:V4-U01": "LAB-U01",
+    "legacy:work:V4-U02": "LAB-U02",
+    "legacy:work:V4-E01": "LAB-E01",
+    "legacy:work:V4-R01": "LAB-R01",
+    "V5-CP01-L01": "CP01-L01",
+    "V5-CP01-B01": "CP01-B01",
+    "V5-CP01-E01": "CP01-E01",
+    "V5-CP02-L01": "CP02-L01",
+    "V5-CP02-B01": "CP02-B01",
+    "V5-CP02-E01": "CP02-E01",
+    "V5-CP03-L01": "CP03-L01",
+    "V5-CP03-B01": "CP03-B01",
+    "V5-CP03-E01": "CP03-E01",
+    "V5-CP04-L01": "CP04-L01",
+    "V5-CP04-B01": "CP04-B01",
+    "V5-CP04-E01": "CP04-E01",
+    "V5-CP05-L01": "CP05-L01",
+    "V5-CP05-B01": "CP05-B01",
+    "V5-CP05-E01": "CP05-E01",
+    "V5-CP06-L01": "CP06-L01",
+    "V5-CP06-B01": "CP06-B01",
+    "V5-CP06-E01": "CP06-E01",
+    "V5-CP07-L01": "CP07-L01",
+    "V5-CP07-B01": "CP07-B01",
+    "V5-CP07-E01": "CP07-E01",
+    "V5-CP08-L01": "CP08-L01",
+    "V5-CP08-B01": "CP08-B01",
+    "V5-CP08-E01": "CP08-E01",
+    "V5-CP09-L01": "CP09-L01",
+    "V5-CP09-B01": "CP09-B01",
+    "V5-CP09-E01": "CP09-E01",
+    "V5-CP10-L01": "CP10-L01",
+    "V5-CP10-B01": "CP10-B01",
+    "V5-CP10-E01": "CP10-E01",
+    "V5-CP11-L01": "CP11-L01",
+    "V5-CP11-B01": "CP11-B01",
+    "V5-CP11-E01": "CP11-E01",
+    "V5-CP12-L01": "CP12-L01",
+    "V5-CP12-B01": "CP12-B01",
+    "V5-CP12-E01": "CP12-E01",
+    "V5-CP13-L01": "CP13-L01",
+    "V5-CP13-B01": "CP13-B01",
+    "V5-CP13-E01": "CP13-E01",
+    "V5-CP14-L01": "CP14-L01",
+    "V5-CP14-B01": "CP14-B01",
+    "V5-CP14-E01": "CP14-E01",
+    "V5-CP15-L01": "CP15-L01",
+    "V5-CP15-B01": "CP15-B01",
+    "V5-CP15-E01": "CP15-E01",
+    "V5-CP16-L01": "CP16-L01",
+    "V5-CP16-B01": "CP16-B01",
+    "V5-CP16-E01": "CP16-E01",
+    "V5-CP17-L01": "CP17-L01",
+    "V5-CP17-B01": "CP17-B01",
+    "V5-CP17-E01": "CP17-E01",
+    "V5-CP18-L01": "CP18-L01",
+    "V5-CP18-B01": "CP18-B01",
+    "V5-CP18-E01": "CP18-E01",
+    "V5-CP19-L01": "CP19-L01",
+    "V5-CP19-B01": "CP19-B01",
+    "V5-CP19-E01": "CP19-E01",
+    "V5-CP20-L01": "CP20-L01",
+    "V5-CP20-B01": "CP20-B01",
+    "V5-CP20-E01": "CP20-E01",
+    "V5-CP21-L01": "CP21-L01",
+    "V5-CP21-B01": "CP21-B01",
+    "V5-CP21-E01": "CP21-E01",
+    "V5-CP22-L01": "CP22-L01",
+    "V5-CP22-B01": "CP22-B01",
+    "V5-CP22-E01": "CP22-E01",
+    "V5-CP23-L01": "CP23-L01",
+    "V5-CP23-B01": "CP23-B01",
+    "V5-CP23-E01": "CP23-E01",
+    "V5-CP24-L01": "CP24-L01",
+    "V5-CP24-B01": "CP24-B01",
+    "V5-CP24-E01": "CP24-E01",
+    "V5-CP25-L01": "CP25-L01",
+    "V5-CP25-B01": "CP25-B01",
+    "V5-CP25-E01": "CP25-E01",
+    "V5-CP26-L01": "CP26-L01",
+    "V5-CP26-B01": "CP26-B01",
+    "V5-CP26-E01": "CP26-E01",
+    "V5-CP27-L01": "CP27-L01",
+    "V5-CP27-B01": "CP27-B01",
+    "V5-CP27-E01": "CP27-E01"
+  },
+  "skillLabels": {
+    "SK-BASE": "SK-BASE",
+    "SK-GEOM": "SK-GEOM",
+    "SK-ML": "SK-ML",
+    "SK-CONTROL": "SK-CONTROL",
+    "SK-RL": "SK-RL",
+    "v4:skill:6": "KN-01",
+    "v4:skill:7": "KN-02",
+    "v4:skill:8": "KN-03",
+    "v4:skill:9": "KN-04",
+    "v4:skill:10": "KN-05",
+    "v4:skill:11": "KN-06",
+    "v4:skill:12": "KN-07",
+    "v4:skill:13": "KN-08",
+    "v4:skill:14": "KN-09",
+    "v4:skill:15": "KN-10",
+    "v4:skill:16": "KN-11",
+    "v4:skill:17": "KN-12"
+  },
+  "resources": [
+    {
+      "id": "C01",
+      "title": "Modern Robotics",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K1",
+        "v4:course:K1"
+      ],
+      "sections": [
+        "SE(3), forward/inverse kinematics, trajectory và control. Làm transform test và IK trong project.",
+        "Ch. 2–6: SE(3), FK, Jacobian, IK"
+      ],
+      "urls": [
+        "https://www.coursera.org/specializations/modernrobotics",
+        "https://modernrobotics.northwestern.edu/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K1",
+          "sections": "SE(3), forward/inverse kinematics, trajectory và control. Làm transform test và IK trong project.",
+          "url": "https://www.coursera.org/specializations/modernrobotics",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K1",
+          "sections": "Ch. 2–6: SE(3), FK, Jacobian, IK",
+          "url": "https://modernrobotics.northwestern.edu/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "ROS 2 tutorials + Nav2",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K2",
+        "v4:course:K2"
+      ],
+      "sections": [
+        "Nodes, actions, QoS, TF, lifecycle, navigation và recovery. Đầu ra là ROS packages + launch/test.",
+        "Node, action, TF, QoS; Nav2 setup/recovery"
+      ],
+      "urls": [
+        "https://docs.nav2.org/jazzy/getting_started/",
+        "https://docs.nav2.org/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K2",
+          "sections": "Nodes, actions, QoS, TF, lifecycle, navigation và recovery. Đầu ra là ROS packages + launch/test.",
+          "url": "https://docs.nav2.org/jazzy/getting_started/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K2",
+          "sections": "Node, action, TF, QoS; Nav2 setup/recovery",
+          "url": "https://docs.nav2.org/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "ETH Autonomous Mobile Robots",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K3"
+      ],
+      "sections": [
+        "Localization, mapping, sensor models, planning. So odom/AMCL với simulator ground truth."
+      ],
+      "urls": [
+        "https://online.ethz.ch/courses/course-v1%3AETH%2BAMRx_FS2021%2B2021-T1/about"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K3",
+          "sections": "Localization, mapping, sensor models, planning. So odom/AMCL với simulator ground truth.",
+          "url": "https://online.ethz.ch/courses/course-v1%3AETH%2BAMRx_FS2021%2B2021-T1/about",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "Hugging Face VLM module",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K4"
+      ],
+      "sections": [
+        "VLM architecture/adaptation. So OCR+validation và VLM, kiểm tra hallucination và latency."
+      ],
+      "urls": [
+        "https://huggingface.co/learn/smol-course/en/unit3/1"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K4",
+          "sections": "VLM architecture/adaptation. So OCR+validation và VLM, kiểm tra hallucination và latency.",
+          "url": "https://huggingface.co/learn/smol-course/en/unit3/1",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "Hugging Face Robotics Course",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K5",
+        "v4:course:K6"
+      ],
+      "sections": [
+        "Dữ liệu episode, imitation learning, policy inference. BC/ACT có đánh giá vòng kín trước VLA.",
+        "Classical robotics, robot learning, LeRobot"
+      ],
+      "urls": [
+        "https://huggingface.co/learn/robotics-course/en/unit0/1",
+        "https://huggingface.co/learn/robotics-course/unit0/1"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K5",
+          "sections": "Dữ liệu episode, imitation learning, policy inference. BC/ACT có đánh giá vòng kín trước VLA.",
+          "url": "https://huggingface.co/learn/robotics-course/en/unit0/1",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K6",
+          "sections": "Classical robotics, robot learning, LeRobot",
+          "url": "https://huggingface.co/learn/robotics-course/unit0/1",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "NVIDIA Isaac Sim / Isaac Lab",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K6"
+      ],
+      "sections": [
+        "Sensors, articulation, domain randomization, training/evaluation task."
+      ],
+      "urls": [
+        "https://developer.nvidia.com/isaac/sim/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K6",
+          "sections": "Sensors, articulation, domain randomization, training/evaluation task.",
+          "url": "https://developer.nvidia.com/isaac/sim/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "Berkeley CS285",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K7",
+        "v4:course:K8"
+      ],
+      "sections": [
+        "Chọn imitation learning và policy evaluation; RL chỉ làm khi có giả thuyết và budget.",
+        "Intro + imitation learning; RL chỉ khi chọn nhánh"
+      ],
+      "urls": [
+        "https://rail.eecs.berkeley.edu/deeprlcourse/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K7",
+          "sections": "Chọn imitation learning và policy evaluation; RL chỉ làm khi có giả thuyết và budget.",
+          "url": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K8",
+          "sections": "Intro + imitation learning; RL chỉ khi chọn nhánh",
+          "url": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "PX4 Guide",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K8",
+        "v4:course:K9"
+      ],
+      "sections": [
+        "Flight modes, mission, MAVLink, offboard, timestamps, failsafe. Lưu log SITL và frame tests.",
+        "SITL, offboard, frame, failsafe, mission"
+      ],
+      "urls": [
+        "https://docs.px4.io/main/en/simulation/index",
+        "https://docs.px4.io/main/en/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K8",
+          "sections": "Flight modes, mission, MAVLink, offboard, timestamps, failsafe. Lưu log SITL và frame tests.",
+          "url": "https://docs.px4.io/main/en/simulation/index",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K9",
+          "sections": "SITL, offboard, frame, failsafe, mission",
+          "url": "https://docs.px4.io/main/en/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "MIT Underactuated Robotics",
+      "type": "course",
+      "memberIds": [
+        "v3:course:K9",
+        "v4:course:K4"
+      ],
+      "sections": [
+        "Feedback, trajectory optimization, system identification. Dùng để giải thích lỗi điều khiển.",
+        "Pendulum, feedback, quadrotor, trajectory optimization"
+      ],
+      "urls": [
+        "https://underactuated.mit.edu/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v3:course:K9",
+          "sections": "Feedback, trajectory optimization, system identification. Dùng để giải thích lỗi điều khiển.",
+          "url": "https://underactuated.mit.edu/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        },
+        {
+          "id": "v4:course:K4",
+          "sections": "Pendulum, feedback, quadrotor, trajectory optimization",
+          "url": "https://underactuated.mit.edu/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "PythonRobotics",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K3"
+      ],
+      "sections": [
+        "EKF, particle, grid map, A*, pure pursuit"
+      ],
+      "urls": [
+        "https://atsushisakai.github.io/PythonRobotics/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K3",
+          "sections": "EKF, particle, grid map, A*, pure pursuit",
+          "url": "https://atsushisakai.github.io/PythonRobotics/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Stanford CS231n",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K5"
+      ],
+      "sections": [
+        "CNN, detection, representation learning"
+      ],
+      "urls": [
+        "https://cs231n.stanford.edu/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K5",
+          "sections": "CNN, detection, representation learning",
+          "url": "https://cs231n.stanford.edu/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "LeRobot docs",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K7"
+      ],
+      "sections": [
+        "Dataset, BC/ACT, evaluation, policy inference"
+      ],
+      "urls": [
+        "https://huggingface.co/docs/lerobot/index"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K7",
+          "sections": "Dataset, BC/ACT, evaluation, policy inference",
+          "url": "https://huggingface.co/docs/lerobot/index",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "PyTorch tutorials",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K10"
+      ],
+      "sections": [
+        "Training loop, data loader, profiling"
+      ],
+      "urls": [
+        "https://docs.pytorch.org/tutorials/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K10",
+          "sections": "Training loop, data loader, profiling",
+          "url": "https://docs.pytorch.org/tutorials/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "MoveIt 2",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K11"
+      ],
+      "sections": [
+        "Motion planning, planning scene, collision check"
+      ],
+      "urls": [
+        "https://moveit.picknik.ai/"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K11",
+          "sections": "Motion planning, planning scene, collision check",
+          "url": "https://moveit.picknik.ai/",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Nav2 docs source",
+      "type": "course",
+      "memberIds": [
+        "v4:course:K12"
+      ],
+      "sections": [
+        "Planner/controller/recovery APIs, phiên bản pin"
+      ],
+      "urls": [
+        "https://github.com/ros-navigation/navigation2"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:course:K12",
+          "sections": "Planner/controller/recovery APIs, phiên bản pin",
+          "url": "https://github.com/ros-navigation/navigation2",
+          "codeUrl": null,
+          "year": null,
+          "codeStatus": null
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P01"
+      ],
+      "sections": [
+        "A*; heuristic admissibility"
+      ],
+      "urls": [
+        "https://ieeexplore.ieee.org/document/4082128"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P01",
+          "sections": "A*; heuristic admissibility",
+          "url": "https://ieeexplore.ieee.org/document/4082128",
+          "codeUrl": null,
+          "year": "1968",
+          "codeStatus": "Không có code chính thức"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "The Dynamic Window Approach to Collision Avoidance",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P02"
+      ],
+      "sections": [
+        "Sampling velocity, objective, collision"
+      ],
+      "urls": [
+        "https://publications.ri.cmu.edu/storage/publications/pub_files/pub1/fox_dieter_1997_1/fox_dieter_1997_1.pdf"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P02",
+          "sections": "Sampling velocity, objective, collision",
+          "url": "https://publications.ri.cmu.edu/storage/publications/pub_files/pub1/fox_dieter_1997_1/fox_dieter_1997_1.pdf",
+          "codeUrl": null,
+          "year": "1997",
+          "codeStatus": "Không có code chính thức"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "ORB-SLAM3",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P03"
+      ],
+      "sections": [
+        "Visual(-inertial) SLAM; đọc kiến trúc"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2007.11898",
+        "https://github.com/UZ-SLAMLab/ORB_SLAM3"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P03",
+          "sections": "Visual(-inertial) SLAM; đọc kiến trúc",
+          "url": "https://arxiv.org/abs/2007.11898",
+          "codeUrl": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+          "year": "2021",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "Attention Is All You Need",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P04"
+      ],
+      "sections": [
+        "Scaled dot-product attention"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1706.03762",
+        "https://github.com/tensorflow/tensor2tensor"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P04",
+          "sections": "Scaled dot-product attention",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "codeUrl": "https://github.com/tensorflow/tensor2tensor",
+          "year": "2017",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P05"
+      ],
+      "sections": [
+        "Contrastive image-text; zero-shot"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2103.00020",
+        "https://github.com/openai/CLIP"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P05",
+          "sections": "Contrastive image-text; zero-shot",
+          "url": "https://arxiv.org/abs/2103.00020",
+          "codeUrl": "https://github.com/openai/CLIP",
+          "year": "2021",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "Grounding DINO",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P06"
+      ],
+      "sections": [
+        "Open-vocabulary detection"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2303.05499",
+        "https://github.com/IDEA-Research/GroundingDINO"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P06",
+          "sections": "Open-vocabulary detection",
+          "url": "https://arxiv.org/abs/2303.05499",
+          "codeUrl": "https://github.com/IDEA-Research/GroundingDINO",
+          "year": "2023/24",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "Segment Anything",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P07"
+      ],
+      "sections": [
+        "Promptable segmentation"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2304.02643",
+        "https://github.com/facebookresearch/segment-anything"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P07",
+          "sections": "Promptable segmentation",
+          "url": "https://arxiv.org/abs/2304.02643",
+          "codeUrl": "https://github.com/facebookresearch/segment-anything",
+          "year": "2023",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "title": "DINOv2",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P08"
+      ],
+      "sections": [
+        "Self-supervised visual features"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2304.07193",
+        "https://github.com/facebookresearch/dinov2"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P08",
+          "sections": "Self-supervised visual features",
+          "url": "https://arxiv.org/abs/2304.07193",
+          "codeUrl": "https://github.com/facebookresearch/dinov2",
+          "year": "2023",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "title": "Do As I Can, Not As I Say (SayCan)",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P09"
+      ],
+      "sections": [
+        "Language score × affordance score"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2204.01691",
+        "https://github.com/google-research/google-research/tree/master/saycan"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P09",
+          "sections": "Language score × affordance score",
+          "url": "https://arxiv.org/abs/2204.01691",
+          "codeUrl": "https://github.com/google-research/google-research/tree/master/saycan",
+          "year": "2022",
+          "codeStatus": "Code tác giả / ví dụ"
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ACT)",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P10"
+      ],
+      "sections": [
+        "Action chunking, temporal ensembling"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2304.13705",
+        "https://github.com/tonyzhaozh/act"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P10",
+          "sections": "Action chunking, temporal ensembling",
+          "url": "https://arxiv.org/abs/2304.13705",
+          "codeUrl": "https://github.com/tonyzhaozh/act",
+          "year": "2023",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P11"
+      ],
+      "sections": [
+        "Denoising action sequence"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2303.04137",
+        "https://github.com/real-stanford/diffusion_policy"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P11",
+          "sections": "Denoising action sequence",
+          "url": "https://arxiv.org/abs/2303.04137",
+          "codeUrl": "https://github.com/real-stanford/diffusion_policy",
+          "year": "2023",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P12"
+      ],
+      "sections": [
+        "VLA adaptation và action tokenization"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2406.09246",
+        "https://github.com/openvla/openvla"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P12",
+          "sections": "VLA adaptation và action tokenization",
+          "url": "https://arxiv.org/abs/2406.09246",
+          "codeUrl": "https://github.com/openvla/openvla",
+          "year": "2024",
+          "codeStatus": "Code tác giả"
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+      "type": "paper",
+      "memberIds": [
+        "v4:paper:P13"
+      ],
+      "sections": [
+        "VLA nhỏ, inference bất đồng bộ"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2506.01844",
+        "https://github.com/huggingface/lerobot"
+      ],
+      "status": "source-unverified",
+      "details": [
+        {
+          "id": "v4:paper:P13",
+          "sections": "VLA nhỏ, inference bất đồng bộ",
+          "url": "https://arxiv.org/abs/2506.01844",
+          "codeUrl": "https://github.com/huggingface/lerobot",
+          "year": "2025",
+          "codeStatus": "Code tác giả (LeRobot)"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "ONNX Runtime",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K13"
+      ],
+      "sections": [
+        "Graph export, profiling, quantization calibration"
+      ],
+      "urls": [
+        "https://onnxruntime.ai/docs/"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K13",
+          "sections": "Graph export, profiling, quantization calibration",
+          "url": "https://onnxruntime.ai/docs/",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "title": "Hugging Face LLM Course",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K14"
+      ],
+      "sections": [
+        "Tokenization, transformer inference; thêm KV cache toy"
+      ],
+      "urls": [
+        "https://huggingface.co/learn/llm-course/"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K14",
+          "sections": "Tokenization, transformer inference; thêm KV cache toy",
+          "url": "https://huggingface.co/learn/llm-course/",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "scikit-learn User Guide",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K15"
+      ],
+      "sections": [
+        "Time-aware split, precision/recall, anomaly detection"
+      ],
+      "urls": [
+        "https://scikit-learn.org/stable/user_guide.html"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K15",
+          "sections": "Time-aware split, precision/recall, anomaly detection",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "Gazebo docs",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K16"
+      ],
+      "sections": [
+        "Headless worlds, sensors, regression"
+      ],
+      "urls": [
+        "https://gazebosim.org/docs/"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K16",
+          "sections": "Headless worlds, sensors, regression",
+          "url": "https://gazebosim.org/docs/",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "title": "ROS bag2",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K17"
+      ],
+      "sections": [
+        "Recording, storage, timestamp replay"
+      ],
+      "urls": [
+        "https://github.com/ros2/rosbag2"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K17",
+          "sections": "Recording, storage, timestamp replay",
+          "url": "https://github.com/ros2/rosbag2",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "title": "Open-RMF",
+      "type": "docs",
+      "memberIds": [
+        "v5:course:K18"
+      ],
+      "sections": [
+        "Fleet adapter, traffic coordination; optional"
+      ],
+      "urls": [
+        "https://github.com/open-rmf/rmf"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:course:K18",
+          "sections": "Fleet adapter, traffic coordination; optional",
+          "url": "https://github.com/open-rmf/rmf",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "title": "Kalman, A New Approach to Linear Filtering and Prediction Problems (1960), DOI",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P14"
+      ],
+      "sections": [
+        "Core CP03/16: equation-to-code KF/EKF, verify noise effects"
+      ],
+      "urls": [
+        "https://doi.org/10.1115/1.3662552"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P14",
+          "sections": "Core CP03/16: equation-to-code KF/EKF, verify noise effects",
+          "url": "https://doi.org/10.1115/1.3662552",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "Sampling-based Algorithms for Optimal Motion Planning",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P15"
+      ],
+      "sections": [
+        "Optional CP04: RRT* toy, budget/runtime/cost"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1105.1186"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P15",
+          "sections": "Optional CP04: RRT* toy, budget/runtime/cost",
+          "url": "https://arxiv.org/abs/1105.1186",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "title": "DAgger",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P16"
+      ],
+      "sections": [
+        "Core CP10: covariate shift; compare BC/expert corrections"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1011.0686"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P16",
+          "sections": "Core CP10: covariate shift; compare BC/expert corrections",
+          "url": "https://arxiv.org/abs/1011.0686",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "title": "RT-1",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P17"
+      ],
+      "sections": [
+        "Read CP12: token/action representation"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2212.06817",
+        "https://github.com/google-research/robotics_transformer"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P17",
+          "sections": "Read CP12: token/action representation",
+          "url": "https://arxiv.org/abs/2212.06817",
+          "codeUrl": "https://github.com/google-research/robotics_transformer"
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "title": "RT-2",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P18"
+      ],
+      "sections": [
+        "Read CP12: VLM to actions"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2307.15818"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P18",
+          "sections": "Read CP12: VLM to actions",
+          "url": "https://arxiv.org/abs/2307.15818",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "title": "π0",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P19"
+      ],
+      "sections": [
+        "Advanced CP12: flow matching/action horizon; read or pilot only"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2410.24164",
+        "https://github.com/Physical-Intelligence/openpi"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P19",
+          "sections": "Advanced CP12: flow matching/action horizon; read or pilot only",
+          "url": "https://arxiv.org/abs/2410.24164",
+          "codeUrl": "https://github.com/Physical-Intelligence/openpi"
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "title": "DreamerV3",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P20"
+      ],
+      "sections": [
+        "CP13: latent dynamics and imagined rollout"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2301.04104",
+        "https://github.com/danijar/dreamerv3"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P20",
+          "sections": "CP13: latent dynamics and imagined rollout",
+          "url": "https://arxiv.org/abs/2301.04104",
+          "codeUrl": "https://github.com/danijar/dreamerv3"
+        }
+      ]
+    },
+    {
+      "id": "P21",
+      "title": "TD-MPC2",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P21"
+      ],
+      "sections": [
+        "CP13: model-based planning; small benchmark"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2310.16828",
+        "https://github.com/nicklashansen/tdmpc2"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P21",
+          "sections": "CP13: model-based planning; small benchmark",
+          "url": "https://arxiv.org/abs/2310.16828",
+          "codeUrl": "https://github.com/nicklashansen/tdmpc2"
+        }
+      ]
+    },
+    {
+      "id": "P22",
+      "title": "Minimum Snap Trajectory Generation and Control for Quadrotors (2011), DOI",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P22"
+      ],
+      "sections": [
+        "CP16: offline trajectory optimization for simulation"
+      ],
+      "urls": [
+        "https://doi.org/10.1109/ICRA.2011.5980409"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P22",
+          "sections": "CP16: offline trajectory optimization for simulation",
+          "url": "https://doi.org/10.1109/ICRA.2011.5980409",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "title": "VINS-Mono",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P23"
+      ],
+      "sections": [
+        "CP17: read VIO; optional public dataset benchmark"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1708.03852",
+        "https://github.com/HKUST-Aerial-Robotics/VINS-Mono"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P23",
+          "sections": "CP17: read VIO; optional public dataset benchmark",
+          "url": "https://arxiv.org/abs/1708.03852",
+          "codeUrl": "https://github.com/HKUST-Aerial-Robotics/VINS-Mono"
+        }
+      ]
+    },
+    {
+      "id": "P24",
+      "title": "LayoutLMv3",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P24"
+      ],
+      "sections": [
+        "CP20: layout/text/image, compare OCR baseline"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2204.08387",
+        "https://github.com/microsoft/unilm"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P24",
+          "sections": "CP20: layout/text/image, compare OCR baseline",
+          "url": "https://arxiv.org/abs/2204.08387",
+          "codeUrl": "https://github.com/microsoft/unilm"
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "title": "Proximal Policy Optimization Algorithms",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P25"
+      ],
+      "sections": [
+        "CP22/27: reward/termination, learning curve vs classical"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1707.06347"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P25",
+          "sections": "CP22/27: reward/termination, learning curve vs classical",
+          "url": "https://arxiv.org/abs/1707.06347",
+          "codeUrl": null
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "title": "Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World",
+      "type": "paper",
+      "memberIds": [
+        "v5:paper:P26"
+      ],
+      "sections": [
+        "CP26: controlled randomization, readiness not transfer proof"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/1703.06907"
+      ],
+      "status": "candidate",
+      "details": [
+        {
+          "id": "v5:paper:P26",
+          "sections": "CP26: controlled randomization, readiness not transfer proof",
+          "url": "https://arxiv.org/abs/1703.06907",
+          "codeUrl": null
+        }
+      ]
+    }
+  ],
+  "foundation": {
+    "0.1": {
+      "goal": "Tự build và chạy một ROS 2 package C++/Python, ghi đủ môi trường để chạy lại.",
+      "prepare": "Terminal, Git, Python/C++ cơ bản và dung lượng cho simulator. Ghi OS/CPU/RAM/GPU trước khi chọn cặp ROS 2/Gazebo tương thích.",
+      "read": [
+        [
+          "ROS 2 tutorials",
+          "https://docs.ros.org/",
+          "Chọn đúng distribution đã cài; đọc beginner CLI, workspace, package, publisher/subscriber. Để Nav2 sang P1."
+        ]
+      ],
+      "checks": [
+        "Từ terminal mới, build package và chạy được publisher/subscriber.",
+        "Giải thích node, topic, source môi trường và build dependency."
+      ],
+      "mistakes": "Quên source workspace; trộn distribution; dependency khác README. Ghi lỗi và phiên bản thực tế thay vì đổi nhiều biến cùng lúc.",
+      "next": "0.2",
+      "artifacts": [
+        "environment.md: OS, version, cách cài",
+        "src/ và launch/; lệnh build/chạy",
+        "README quickstart và log lỗi setup"
+      ]
+    },
+    "0.2": {
+      "goal": "Chuyển điểm/pose giữa các frame đúng chiều, đúng đơn vị và kiểm chứng độc lập.",
+      "prepare": "Vector, matrix và radian. Vẽ frame map/base/camera trước khi viết công thức.",
+      "read": [
+        [
+          "Modern Robotics",
+          "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+          "Ch. 3: rigid-body motions, rotation, homogeneous transforms; học phần cần cho frame/pose trước."
+        ]
+      ],
+      "checks": [
+        "Identity giữ nguyên điểm; quay 90° có kết quả tính tay.",
+        "T × inverse(T) gần identity theo tolerance đã ghi.",
+        "So chiều transform với TF/RViz và giải thích active/passive convention."
+      ],
+      "mistakes": "Nhầm độ/radian, thứ tự nhân, chiều frame hoặc thứ tự quaternion. Ghi convention vào frames.md.",
+      "next": "0.3",
+      "artifacts": [
+        "frames.md: frame, chiều và đơn vị",
+        "Module transform thuận/nghịch",
+        "Tests identity, 90°, round-trip với expected value độc lập"
+      ]
+    },
+    "0.3": {
+      "goal": "Phân biệt sai số tracking, odom drift và tác động của delay bằng log và plot.",
+      "prepare": "0.1 chạy được; hiểu frame và timestamp từ 0.2. Chọn đường ngắn, lưu cùng goal set để so.",
+      "read": [
+        [
+          "MIT Underactuated Robotics",
+          "https://underactuated.mit.edu/",
+          "Đọc ý tưởng feedback/dynamics phù hợp bài toy; phần pendulum dùng để hiểu mô hình. Không cần học toàn bộ khóa cho task này."
+        ]
+      ],
+      "checks": [
+        "Log target, odom và simulator ground truth với timestamp.",
+        "So cùng cấu hình trước/sau inject delay; báo control error riêng odom drift.",
+        "Giải thích overshoot và giới hạn của thí nghiệm."
+      ],
+      "mistakes": "So hai run khác waypoint hoặc clock; dùng ground truth làm đầu vào rồi gọi đó là estimation. Cố định protocol trước.",
+      "next": "0.4",
+      "artifacts": [
+        "Controller config và waypoint",
+        "Trajectory CSV có timestamp",
+        "Tracking-error plot và ghi chú delay/failure"
+      ]
+    },
+    "0.4": {
+      "goal": "Train, lưu/khôi phục và eval model nhỏ với split và config tái lập.",
+      "prepare": "Python, tensor và gradient cơ bản. Bắt đầu CPU với dataset/model nhỏ; ghi seed và cách chia dữ liệu.",
+      "read": [
+        [
+          "PyTorch Learn the Basics",
+          "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+          "Datasets/DataLoaders → build model → optimization → save/load."
+        ]
+      ],
+      "checks": [
+        "Train/validation/test tách biệt và không tuning bằng test.",
+        "Phân biệt train()/eval(), gradient và no_grad().",
+        "Reload checkpoint rồi eval cùng input; kết quả trong tolerance đã công bố."
+      ],
+      "mistakes": "Data leakage; quên eval(); chỉ lưu weights khi cần resume optimizer; chỉ báo best run. Ghi split, seed, config và giới hạn.",
+      "next": "",
+      "artifacts": [
+        "train.py, eval.py và config",
+        "Checkpoint cùng hướng dẫn load",
+        "Learning curve và kết quả kiểm tra khôi phục"
+      ]
+    },
+    "V4-L01": {
+      "goal": "Mở rộng 0.2 bằng FK 2-link và test SE(3); đo phần bổ sung riêng.",
+      "prepare": "Có transform và unit tests của 0.2; hiểu sin/cos, độ dài link và joint angle.",
+      "read": [
+        [
+          "Modern Robotics",
+          "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+          "Ch. 3–4: homogeneous transforms và forward kinematics."
+        ]
+      ],
+      "checks": [
+        "FK tại góc 0 và 90° khớp kết quả tính tay.",
+        "So một vài pose với thư viện/simulator và ghi tolerance."
+      ],
+      "mistakes": "Cộng lại toàn bộ giờ 0.2; dùng cùng công thức lỗi để sinh expected value. Tách phần FK mới.",
+      "next": "0.3",
+      "artifacts": [
+        "Geometry notebook",
+        "FK 2-link với expected values độc lập",
+        "README nêu phần thêm so với 0.2"
+      ]
+    }
+  },
+  "knowledge": [
+    {
+      "id": "skill-0",
+      "title": "Đại số tuyến tính, xác suất",
+      "basics": "Vector, matrix, Gaussian, covariance",
+      "reused": "P1 EKF; P2 embedding; P4 policy",
+      "target": "L2–L3",
+      "tasks": "V4-L01; 0.2",
+      "check": "Giải thích và test covariance, frame, đơn vị"
+    },
+    {
+      "id": "skill-1",
+      "title": "Geometry SE(2)/SE(3)",
+      "basics": "Rotation, transform, quaternion",
+      "reused": "P2 camera; P4 IK; U1 VIO",
+      "target": "L3",
+      "tasks": "0.2; V4-L01; V4-L08",
+      "check": "Round-trip và transform frame đúng"
+    },
+    {
+      "id": "skill-2",
+      "title": "Kinematics / dynamics",
+      "basics": "FK 2-link; velocity Jacobian",
+      "reused": "P4 IK; U1 quadrotor",
+      "target": "L2–L3",
+      "tasks": "V4-L08; 4.1",
+      "check": "So FK/IK với simulator; giới hạn joint"
+    },
+    {
+      "id": "skill-3",
+      "title": "Estimation / sensor fusion",
+      "basics": "Odom, Gaussian, Kalman",
+      "reused": "P1 EKF/particle; UAV VIO",
+      "target": "L3",
+      "tasks": "V4-L02; 1.2; U1.1",
+      "check": "RMSE/ATE trên held-out, không dùng GT làm input"
+    },
+    {
+      "id": "skill-4",
+      "title": "Planning / optimization",
+      "basics": "A*, Dijkstra, gradient",
+      "reused": "P1 Nav2; P4 trajectory; UAV path",
+      "target": "L3",
+      "tasks": "V4-L03; 1.3",
+      "check": "Benchmark runtime, path, constraint"
+    },
+    {
+      "id": "skill-5",
+      "title": "Control",
+      "basics": "PID, saturation, discrete time",
+      "reused": "P1 tracking; U0/U1 flight",
+      "target": "L3",
+      "tasks": "0.3; V4-L04",
+      "check": "Tracking error và stability khi delay/noise"
+    },
+    {
+      "id": "skill-6",
+      "title": "ROS2/C++/systems",
+      "basics": "Node, action, TF, QoS, test",
+      "reused": "P1/P3/UAV/edge",
+      "target": "L3–L4",
+      "tasks": "0.1; 3.1–3.4",
+      "check": "Build sạch, replay lỗi, test interface"
+    },
+    {
+      "id": "skill-7",
+      "title": "CV / 3D vision",
+      "basics": "CNN, projection, IoU/mAP",
+      "reused": "P2 perception; P3; UAV",
+      "target": "L3",
+      "tasks": "V4-L05; 2.1–2.4",
+      "check": "Depth/backprojection và split đúng"
+    },
+    {
+      "id": "skill-8",
+      "title": "Transformer / multimodal",
+      "basics": "Attention, contrastive learning",
+      "reused": "P2 CLIP/VLM; P4 ACT; V0",
+      "target": "L2–L4",
+      "tasks": "V4-L06; 2.3; 4.4",
+      "check": "Mini attention test, prompt sensitivity"
+    },
+    {
+      "id": "skill-9",
+      "title": "Imitation learning",
+      "basics": "BC, covariate shift",
+      "reused": "P4 ACT; Diffusion; VLA",
+      "target": "L3–L4",
+      "tasks": "V4-L09; 4.2–4.5",
+      "check": "Learning curve, closed-loop, 3 seeds"
+    },
+    {
+      "id": "skill-10",
+      "title": "RL / MDP",
+      "basics": "Reward, termination, off-policy",
+      "reused": "NAV-RL; UAV-RL tùy chọn",
+      "target": "L2–L3",
+      "tasks": "NAV-RL; UAV-RL",
+      "check": "So heuristic baseline và sample efficiency"
+    },
+    {
+      "id": "skill-11",
+      "title": "Real-time / deployment",
+      "basics": "Latency budget, profiling, quantization",
+      "reused": "P2/P3/EDGE/IOT",
+      "target": "L3",
+      "tasks": "V4-L07; 2.4; 3.4",
+      "check": "p50/p95, memory, accuracy delta trên target"
+    }
+  ],
+  "paperSteps": [
+    {
+      "id": "R1",
+      "title": "Đọc đúng câu hỏi",
+      "action": "Ghi problem, input/output, giả định, claim chính, metric, dataset, giới hạn.",
+      "evidence": "1 trang paper note",
+      "gate": "Phân biệt claim của paper với mục tiêu mini-lab.",
+      "example": "P10 ACT: vì sao action chunking?"
+    },
+    {
+      "id": "R2",
+      "title": "Tách toán và hệ thống",
+      "action": "Viết pseudocode, tensor shapes, loss, preprocessing, action space.",
+      "evidence": "Sơ đồ + bảng tensor",
+      "gate": "Mỗi phép toán có input/output và test đơn vị.",
+      "example": "P05 CLIP: logits và contrastive loss"
+    },
+    {
+      "id": "R3",
+      "title": "Code phần cốt lõi",
+      "action": "Viết phiên bản nhỏ hoặc chạy official code với môi trường pin.",
+      "evidence": "Script + unit/smoke tests",
+      "gate": "Kết quả toy có expected value độc lập.",
+      "example": "P04 attention; P01 A*"
+    },
+    {
+      "id": "R4",
+      "title": "Reproduce baseline",
+      "action": "Giữ data split, seed, config, commit; đo cùng protocol.",
+      "evidence": "Config + logs + bảng số",
+      "gate": "Nêu chênh lệch với paper và nguyên nhân có thể.",
+      "example": "P10 ACT vs BC cùng data"
+    },
+    {
+      "id": "R5",
+      "title": "Ablation và stress test",
+      "action": "Đổi một yếu tố/lần; 3 seed khi stochastic; test OOD/failure.",
+      "evidence": "Bảng ablation + CI/SD",
+      "gate": "Báo variance và negative results, không chỉ best run.",
+      "example": "P09 feasibility validator"
+    },
+    {
+      "id": "R6",
+      "title": "Tích hợp và viết lại",
+      "action": "Đưa component vào project, đo end-to-end, latency, recovery.",
+      "evidence": "PR/repo + benchmark + failure report",
+      "gate": "Có release và giới hạn được ghi rõ.",
+      "example": "P3 planner; P4 policy inference"
+    }
+  ],
+  "legacyGates": [
+    {
+      "id": "P0 v0.1",
+      "after": "0.1–0.4; L01 nếu chọn",
+      "deliverable": "ROS2 package, transform tests, model nhỏ",
+      "protocol": "Build máy sạch; test transform thuận/nghịch",
+      "target": "Chạy lại từ README; test pass",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P1 v0.1",
+      "after": "1.1–1.2",
+      "deliverable": "Robot goal navigation Gazebo",
+      "protocol": "10 scenario smoke; log TF/odom/map",
+      "target": "Goal hoàn thành, log đủ",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P1 v0.2",
+      "after": "1.3; L02–L04 nếu chọn",
+      "deliverable": "Nav2 benchmark + thuật toán toy đã chọn",
+      "protocol": "Map/noise/delay controlled, same goal set",
+      "target": "Thuật toán đã chọn có test và so baseline",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P1 v1.0",
+      "after": "1.4",
+      "deliverable": "Navigation repo và failure report",
+      "protocol": "≥100 ID + ≥100 OOD episodes; success/collision/path/time",
+      "target": "Ngưỡng ID tham khảo Danh gia E1; báo OOD degradation",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P2 v0.1",
+      "after": "2.1–2.2; L05 nếu chọn",
+      "deliverable": "RGB-D pipeline, split, calibration",
+      "protocol": "Scene-held-out, ID exact match, latency",
+      "target": "Không leak scene; frame đúng",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P2 v1.0",
+      "after": "2.3–2.4; L06/L07 nếu chọn",
+      "deliverable": "OCR/VLM comparison + API",
+      "protocol": "Cùng test; false confirmation, p95, VRAM",
+      "target": "Chọn phương pháp theo metric thực",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P3 v1.0",
+      "after": "3.1–3.4",
+      "deliverable": "Find-and-report full system",
+      "protocol": "Held-out tasks; invalid action/recovery/task completion",
+      "target": "Có fault tests, failure analysis",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P4 v0.1",
+      "after": "4.1–4.2; L08 nếu chọn",
+      "deliverable": "Scripted expert + dataset card",
+      "protocol": "Demo QC, split trajectory/scene, kinematics tests nếu chọn",
+      "target": "Dataset và expert tái lập",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P4 v0.2",
+      "after": "4.3; L09 nếu chọn",
+      "deliverable": "BC policy + learning curve",
+      "protocol": "Closed-loop, 3 seed, unseen scene",
+      "target": "BC so scripted với failure report",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P4 v1.0",
+      "after": "4.4–4.5",
+      "deliverable": "ACT vs BC; model bundle",
+      "protocol": "Same data/test; success/OOD/latency",
+      "target": "Báo cả negative results và stale-action",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "V0 v1.0",
+      "after": "V0.1 + L12 tùy chọn",
+      "deliverable": "VLA language-conditioned demo",
+      "protocol": "Same task/data; instruction ablation",
+      "target": "Chỉ claim language effect nếu đo được",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "U1 v1.0",
+      "after": "U0/U1",
+      "deliverable": "UAV search mission SITL",
+      "protocol": "ID/OOD, collision, recovery, state error",
+      "target": "Failsafe log và mission benchmark",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    },
+    {
+      "id": "P5 liên tục",
+      "after": "Từ P1",
+      "deliverable": "README/video/CV cập nhật sau mỗi release",
+      "protocol": "Repo runbook, metric và limit",
+      "target": "Không chờ hết các nhánh mới ứng tuyển",
+      "sourceStatus": "todo",
+      "sourceResult": "",
+      "sourceEvidence": ""
+    }
+  ],
+  "careerReadiness": [
+    {
+      "B": "G1",
+      "C": "P1",
+      "D": "Robotics intern/junior; simulation/test intern",
+      "E": "1 repo ROS2 tự build/debug, video, held-out benchmark, giải thích 3 failure cases; kiểm tra điều kiện JD.",
+      "F": "C++ ownership/lifetime cơ bản, ROS2 actions/QoS/TF, odom vs localization, planner/controller.",
+      "G": "Chưa có robot thật; không tự nhận production/embedded expertise."
+    },
+    {
+      "B": "G2",
+      "C": "P3",
+      "D": "Robotics Software/System; perception integration",
+      "E": "P1/P2/P3 có reproduce, interface contract, fault tests, system metrics và bài phân tích lỗi.",
+      "F": "Timestamp/data age, frame direction, calibration, latency, recovery, pipeline profiling.",
+      "G": "Mức khớp còn phụ thuộc học vấn, kinh nghiệm và framework thực sự đã dùng."
+    },
+    {
+      "B": "G3",
+      "C": "P4",
+      "D": "Robot Learning / Physical AI engineer hoặc intern phù hợp",
+      "E": "Demos có QC; BC/ACT baseline, 3 seed, closed-loop và OOD; explain data choices/model failures.",
+      "F": "Covariate shift, action space, chunking, leakage, normalization, controlled ablation.",
+      "G": "Nếu chưa làm V0 thì ghi imitation learning/ACT, không ghi đã fine-tune VLA."
+    },
+    {
+      "B": "G4",
+      "C": "U1",
+      "D": "UAV autonomy/perception phù hợp",
+      "E": "PX4 SITL, state/perception/planning, mission logs, failsafe test, rõ ENU/NED và estimator.",
+      "F": "Flight modes, MAVLink, control hierarchy, EKF/VIO concepts, mission recovery.",
+      "G": "JD yêu cầu bay thực địa vẫn còn khoảng trống phần cứng."
+    },
+    {
+      "B": "Nhịp nộp",
+      "C": "Từ G1 trở đi",
+      "D": "2–4 hồ sơ phù hợp/tuần là gợi ý",
+      "E": "Đọc 5 JD, chọn 2–4, mapping 3 yêu cầu quan trọng nhất tới evidence và tailor CV.",
+      "F": "Một mock interview/2 tuần; ghi câu chưa trả lời được thành issue học/build.",
+      "G": "Không đợi làm xong toàn bộ roadmap. Chỉ ghi metric đã đo."
+    },
+    {
+      "B": "Sau 4 tuần",
+      "C": "Review phản hồi",
+      "D": "Điều chỉnh hồ sơ và project",
+      "E": "Ít screening: kiểm tra target/CV/evidence. Có phỏng vấn nhưng yếu kỹ thuật: sửa đúng lỗ hổng.",
+      "F": "Ưu tiên lỗi lặp lại trong feedback. Không kết luận từ vài lần từ chối.",
+      "G": "Không có số project hay chứng chỉ nào bảo đảm tuyển dụng."
+    },
+    {
+      "B": "Ngày nộp",
+      "C": "Công ty / JD URL",
+      "D": "Vai trò",
+      "E": "3 yêu cầu và link evidence",
+      "F": "Phiên bản CV",
+      "G": "Trạng thái",
+      "H": "Feedback / bước tiếp"
+    }
+  ],
+  "deepDive": [
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P2/P3. Phần giữ đủ scope cũ: DOC1–DOC4. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Biến tài liệu scan/PDF tiếng Việt thành dữ liệu có cấu trúc, có validation, search/QA và API."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "CV; OCR; VLM; LLM; Data Engineering; Serving"
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: hóa đơn, hợp đồng, bank statement, CV, biểu mẫu, bảng biểu, ảnh nghiêng/mờ.\nPipeline: detect → deskew/dewarp/denoise/crop → layout → OCR/VLM → LLM extraction → JSON → validation → search/QA."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Tự thu thập hoặc sinh tổng hợp khoảng 2k–10k tài liệu; nhãn text, layout, key-value, table và JSON ground truth."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "PaddleOCR / Tesseract; Qwen3-VL 2B/4B; LLM cho structured extraction; embedding + vector DB."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "LoRA/QLoRA cho document extraction; so sánh PaddleOCR + LLM, VLM direct extraction, OCR + VLM và fine-tuned VLM."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "CER; WER; field F1; table accuracy; accuracy; latency; VRAM; throughput; cost/document."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "FastAPI; Streamlit; PostgreSQL + MinIO; vector DB; Docker."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "AWQ/GPTQ/FP8; ONNX; batching/caching nếu phục vụ nhiều tài liệu."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "PyTorch; Hugging Face; OpenCV; PaddleOCR/Tesseract; FastAPI; Streamlit; PostgreSQL; MinIO; vector DB; Docker; W&B/MLflow; DVC."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "CPU/GPU local hoặc cloud; không cần robotics hardware."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao"
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao — thể hiện multimodal, data pipeline, fine-tuning, evaluation và production serving."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 OCR baseline + preprocessing; P2 structured extraction; P3 VLM/LoRA ablation; P4 API/UI + tối ưu và benchmark."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "OCR perception cho Smart Warehouse Robot; reuse Mini LLM Engine để serving/quantization; có thể deploy edge."
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "Hardware optional — không cần robotics hardware"
+    },
+    {
+      "project": "CP20",
+      "sourceGroupId": "C01",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P2/P3 serving. Phần giữ đủ scope cũ: LLM1–LLM4. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Hiểu LLM từ architecture, SFT/LoRA tới inference optimization và production serving cho trợ lý local."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "LLM; Systems; Serving; Edge AI"
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: prompt kỹ thuật/robotics/Linux/ESP32.\nOutput: token stream qua API.\nTự triển khai các phần cốt lõi: BPE, Transformer, self-attention, RoPE, KV cache, sampling."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Instruction dataset theo một domain nhỏ như robotics Q&A, Linux assistant hoặc ESP32 assistant."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "Qwen / Gemma / Llama-family model nhỏ; Transformer PyTorch tự cài đặt để học; runtime PyTorch → ONNX."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "SFT; LoRA tự implement thử; merge adapter; kiểm thử greedy/top-k/top-p sampling."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "TTFT; tokens/s; throughput; latency; VRAM/RAM; model size; chất lượng đầu ra trên bộ eval domain."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "FastAPI hoặc gRPC; async serving; dashboard benchmark; Docker."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "KV cache; continuous/asynchronous batching ở mức mini; INT8/INT4 quantization; ONNX."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "PyTorch; Hugging Face; FastAPI/gRPC; ONNX; Docker; W&B/MLflow."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "CPU/GPU local; edge GPU chỉ là tùy chọn."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao"
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao — chứng minh kiến thức foundation model và năng lực inference/ML systems thay vì chỉ fine-tune model."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 Transformer/tokenizer/sampling; P2 SFT + LoRA; P3 KV cache + quantization; P4 async API + benchmark dashboard."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Serving backbone cho Document AI, planner của robot và VLM/VLA; chuẩn hóa benchmark latency/memory cho toàn portfolio."
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "Hardware optional — compute-only project"
+    },
+    {
+      "project": "CP19",
+      "sourceGroupId": "C02",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P2 perception. Phần giữ đủ scope cũ: EDGE1–EDGE4. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Xây hệ thống kiểm tra lỗi thị giác kiểu production ML và benchmark deployment trên edge."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "Computer Vision; Anomaly Detection; Edge AI; AIoT"
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: camera/ảnh linh kiện.\nDetect ROI → defect/anomaly model → decision → MQTT → dashboard.\nLỗi: nứt, thiếu screw, sai màu/orientation, vật thể lạ."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "MVTec AD; VisA; PCB defects; bổ sung synthetic data."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "Supervised: YOLO, RT-DETR, MobileNet, EfficientNet.\nUnsupervised: PatchCore, PaDiM, autoencoder, DINO features."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Fine-tune detector/classifier; train anomaly baseline; augmentation và synthetic defects; calibration cho quantization."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "Accuracy/F1/AUROC tùy task; FPS; latency; memory; model size; so sánh FP32/FP16/INT8."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "Camera service → MQTT → dashboard; ONNX/TensorRT hoặc ESP-DL tùy target."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "FP16/INT8; calibration; graph optimization; model pruning/compact backbone khi cần."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "PyTorch; OpenCV; YOLO/RT-DETR; anomalib-style methods; ONNX; TensorRT; MQTT; Docker; dashboard."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "Public/synthetic dataset và camera mô phỏng; camera/edge device thật là bonus."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Trung bình–Cao"
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao — cho thấy CV production, anomaly detection, benchmark và edge deployment."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 dataset + supervised baseline; P2 anomaly baseline; P3 FP32/FP16/INT8 benchmark; P4 MQTT + dashboard + edge demo."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Chia sẻ edge/MQTT stack với AIoT; detector/perception có thể tái dùng cho Robot Navigation, UAV và Warehouse Robot."
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "Mostly sim — public/synthetic data; camera/edge device là bonus"
+    },
+    {
+      "project": "CP18",
+      "sourceGroupId": "C03",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P1. Phần giữ đủ scope cũ: NAV-RL. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Xây learning-based autonomous navigation trong mô phỏng, bắt đầu từ robotics truyền thống rồi thêm RL và language guidance."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "CV; Robotics; ROS 2; SLAM; RL; VLM"
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: RGB-D/LiDAR, velocity, goal/instruction.\nPerception + SLAM → map → global planner → local planner/RL → linear & angular velocity.\nnguồn đã hợp nhất: ngôn ngữ → semantic target → 3D goal."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Bản đồ và scenario mô phỏng; trajectory/navigation logs; parallel environments; domain randomization."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "Nav2/A* global planning; DWA hoặc Pure Pursuit làm local baseline; PPO/SAC cho learned local policy; VLM cho semantic target."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Train RL với state: LiDAR, velocity, goal direction, distance. Reward: reach target, collision, path length, turning, time."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "Success rate; collision rate; path efficiency/SPL; task completion time; inference latency; robustness under domain randomization."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "ROS 2 nodes/services/actions; Gazebo hoặc Isaac Sim/Isaac Lab; logging và replay demo."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "Parallel environments; domain randomization; policy inference optimization."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "ROS 2; Gazebo/Isaac Sim; Isaac Lab; Nav2-style components; PyTorch; PPO/SAC; OpenCV/VLM."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "Mobile robot, RGB-D/LiDAR và world hoàn toàn trong Gazebo/Isaac Sim."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao"
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao — kết hợp robotics, perception, planning, RL và hệ thống ROS."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 Nav2/SLAM + A*/DWA hoặc Pure Pursuit; P2 PPO/SAC; P3 closed-loop simulation; P4 domain randomization + benchmark + sim-to-real readiness."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Navigation core của Smart Warehouse Robot; mở rộng perception từ Edge Vision và semantic grounding từ Document/VLM."
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "100% sim — mobile robot navigation"
+    },
+    {
+      "project": "CP02",
+      "sourceGroupId": "C04",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P4. Phần giữ đủ scope cũ: V0.1. Mở V0.1 ở Cong viec và Huong dan."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Học manipulation có điều kiện ngôn ngữ trong simulation, từ demonstrations và behavior cloning tới VLA."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "VLM; VLA; Robotics; Imitation Learning; RL; ROS"
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: camera views + robot state + instruction, ví dụ “pick up red cube and put it into blue box”.\nOutput: continuous joint positions/actions và gripper state."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "LIBERO; RoboCasa; LeRobot datasets hoặc tự teleoperate/record trajectories; khoảng 50 demonstration episodes là điểm khởi đầu được brainstorm đề xuất cho một task."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "Scripted policy; Behavior Cloning MLP; ACT; SmolVLA (~450M) theo thứ tự tăng dần độ phức tạp."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Scripted policy → record trajectories → LeRobot format → Behavior Cloning → ACT → fine-tune SmolVLA → comparative evaluation."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "Task success rate; collision/contact violation rate; task completion time; inference latency; model size; robustness under scene/object domain randomization."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "Policy inference trong simulator; ROS integration khi ghép mobile manipulation."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "Model nhỏ; action chunking/batched inference theo baseline; tối ưu latency."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "LeRobot; Hugging Face; PyTorch; LIBERO/RoboCasa; ROS 2; simulator."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "Robot arm/manipulator và camera hoàn toàn trong LIBERO/RoboCasa/Isaac Sim."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao"
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao — có research vibe và thể hiện embodied multimodal learning."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 scripted policy + demos; P2 Behavior Cloning; P3 ACT; P4 SmolVLA; P5 closed-loop benchmark + sim-to-real readiness."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Manipulation nguồn đã hợp nhất cho Smart Warehouse Robot; dùng serving/optimization từ Mini LLM Engine và perception từ CV/VLM."
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "100% sim — manipulation/VLA"
+    },
+    {
+      "project": "CP12",
+      "sourceGroupId": "C05",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn U0/U1. Phần giữ đủ scope cũ: UAV-RL. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cho UAV mô phỏng tự tìm mục tiêu bằng vision/VLM, tránh vật cản và tiếp cận target."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "Computer Vision; UAV; RL; VLM; Robotics"
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Scenario: drone bay trong warehouse tìm “red backpack” hoặc “damaged solar panel”.\nCamera → detector/VLM → depth → local map → RL policy → flight controller."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Scenario hình ảnh và trajectory trong Isaac Sim/AirSim; target classes; môi trường randomized."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "Object detector; depth estimation; VLM target reasoning/grounding; RL policy cho avoid + approach."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Train policy trong simulation; domain randomization; có thể tách perception baseline và control policy."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "Target-find success rate; collision rate; path efficiency; task completion time; inference latency; robustness under domain randomization."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "Isaac Sim hoặc AirSim; simulator flight controller; logging/demo video."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "Parallel simulation; domain randomization; policy/model inference optimization."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "Isaac Sim/AirSim; PyTorch; detector/VLM; PPO/SAC-style RL; ROS 2 tùy integration."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "UAV, camera/depth và flight environment hoàn toàn trong simulation."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao"
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao — nổi bật về perception, control, RL, simulation và sim-to-real discussion."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 classical flight/mapping baseline; P2 detector/depth search; P3 PPO/SAC avoid/approach; P4 VLM grounding; P5 randomized closed-loop benchmark."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Tái dùng perception/VLM và RL navigation; là nhánh mở rộng sau Mobile Robot thay vì blocker của flagship."
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "100% sim — UAV search & navigation"
+    },
+    {
+      "project": "CP17",
+      "sourceGroupId": "C06",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P3 telemetry. Phần giữ đủ scope cũ: IOT1–IOT4. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Xây nền tảng TinyML phát hiện bất thường thiết bị từ sensor tới edge inference, MQTT, time-series DB và dashboard."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "AIoT; TinyML; Time Series; Edge AI"
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Input: accelerometer, temperature, current sensor, microphone gắn motor/quạt.\nSampling → FFT/features → TinyML → anomaly score → MQTT → server/DB/dashboard."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Normal motor; bearing fault; imbalance; misalignment; dữ liệu sensor tự thu hoặc dataset tương ứng."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "1D CNN; autoencoder; TCN; Tiny Transformer."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Train anomaly/classification model; export PyTorch → ONNX; calibration và quantization cho ESP32-S3."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "F1/AUROC hoặc anomaly detection metrics; false alarm; latency; RAM/flash; energy/throughput nếu đo được."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "INT8 model trên ESP32-S3 qua ESP-DL; MQTT → server → time-series DB → dashboard."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "W8A8/W8A16/W16A16 benchmark; feature pipeline gọn; memory/latency optimization."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "PyTorch; ONNX; ESP-DL; ESP32; MQTT; time-series DB; dashboard; W&B/MLflow; DVC."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "Public time-series/sensor dataset đủ cho ML pipeline; ESP32 và sensor thật là bonus."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Trung bình–Cao"
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao — thể hiện embedded AI, signal processing, deployment và monitoring end-to-end."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 sensor + data collection; P2 FFT/features + baseline; P3 TinyML; P4 quantization/ESP-DL; P5 MQTT/dashboard."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Chia sẻ edge/MQTT/monitoring với Inspection; telemetry/health module cho Smart Warehouse Robot."
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "Hardware optional — public dataset trước; sensor thật là bonus"
+    },
+    {
+      "project": "CP21",
+      "sourceGroupId": "C07",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Việc để triển khai",
+      "content": "Lõi: xem Cong viec và Huong dan theo giai đoạn P3. Phần giữ đủ scope cũ: W2.1–W2.3. Đọc các ID mở rộng tương ứng trong Mo rong."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Mục tiêu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Ghép navigation, VLM/LLM planning, detection, OCR và tùy chọn VLA thành robot kho đa phương thức."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Miền kỹ năng (nguyên văn nguồn đã hợp nhất)",
+      "content": "LLM; CV; OCR; VLM; VLA; RL; ROS 2; Edge; AIoT"
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Bài toán / input / output (nguyên văn nguồn đã hợp nhất)",
+      "content": "Command “Find package AB123” → LLM/VLM task decomposition → semantic planner → navigation + perception → detect boxes → OCR label → identify/approach → report.\nnguồn đã hợp nhất: bring package to station B bằng manipulation/VLA."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Dữ liệu (nguyên văn nguồn đã hợp nhất)",
+      "content": "Map/scenario kho; package images/labels; navigation episodes; OCR ground truth; manipulation demonstrations cho nguồn đã hợp nhất."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Foundation / baseline (nguyên văn nguồn đã hợp nhất)",
+      "content": "LLM/VLM planner; SLAM + A*/DWA/RL; detector; OCR/VLM; ACT/SmolVLA cho nguồn đã hợp nhất."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Training / fine-tuning (nguyên văn nguồn đã hợp nhất)",
+      "content": "Tích hợp model đã train từ các project thành module; fine-tune grounding/OCR/VLA cho scenario kho; system-level ablation."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Metric (nguyên văn nguồn đã hợp nhất)",
+      "content": "End-to-end success rate; collision rate; path efficiency; package-ID accuracy; task completion time; module inference latency; robustness under domain randomization."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Deployment (nguyên văn nguồn đã hợp nhất)",
+      "content": "ROS 2 graph trong Isaac Sim/Gazebo; API/UI command; logging/monitoring; demo video."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Optimization (nguyên văn nguồn đã hợp nhất)",
+      "content": "Quantize serving/perception; async pipeline; cache; profile latency/VRAM; domain randomization."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Tools / stack (nguyên văn nguồn đã hợp nhất)",
+      "content": "ROS 2; Isaac Sim/Gazebo; PyTorch; Hugging Face; OpenCV; OCR; FastAPI; ONNX/TensorRT; MQTT; Docker."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Hardware / Simulation (nguyên văn nguồn đã hợp nhất)",
+      "content": "Mobile base, camera/RGB-D/LiDAR và arm đều mô phỏng; hardware chỉ ở Phase 3 tùy chọn."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Độ khó nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Rất cao"
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Giá trị CV theo nguồn đã hợp nhất (nguyên văn nguồn đã hợp nhất)",
+      "content": "Cao nhất — flagship chứng minh khả năng tích hợp nhiều ML/robotics subsystem thành một sản phẩm nhỏ."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Các phase gốc (nguyên văn nguồn đã hợp nhất)",
+      "content": "P1 fully simulated find & report; P1.5 language-guided navigation + monitoring; P2 simulated pick & deliver; Phase 3 optional sim-to-real for this or one other flagship."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Liên kết project khác (nguyên văn nguồn đã hợp nhất)",
+      "content": "Tổng hợp Mini LLM Engine + Document OCR/VLM + Edge Vision + Robot Navigation + VLA + AIoT monitoring."
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Khả thi simulation-first (nguyên văn nguồn đã hợp nhất)",
+      "content": "100% sim — flagship integration"
+    },
+    {
+      "project": "CP08",
+      "sourceGroupId": "C08",
+      "section": "Sản phẩm hoàn chỉnh nguồn đã hợp nhất",
+      "content": "Repo có README, dữ liệu/model version, lệnh chạy, benchmark baseline-vs-final, video, failure report và giới hạn. Chọn lõi trước, scope mở rộng chỉ khi đã chọn."
+    }
+  ],
+  "architecture": [
+    {
+      "B": "Nhận yêu cầu như “Find package AB123”.",
+      "C": "Text instruction",
+      "D": "Task request",
+      "E": "Simple UI/API",
+      "F": "Mini LLM Serving Engine",
+      "G": "FastAPI / UI",
+      "I": 1,
+      "J": "User sends “Find package AB123”.",
+      "K": "User Command",
+      "L": "Valid request created",
+      "M": "Mini LLM Engine"
+    },
+    {
+      "B": "Phân rã task và trích package ID, target/station.",
+      "C": "Instruction + optional camera context",
+      "D": "Structured plan",
+      "E": "LLM/VLM; structured JSON",
+      "F": "Mini LLM Engine + Document AI",
+      "G": "Async model service",
+      "I": 2,
+      "J": "Planner extracts package ID and decomposes the task.",
+      "K": "LLM/VLM Task Planner",
+      "L": "Structured plan is valid",
+      "M": "Mini LLM Engine + Document AI"
+    },
+    {
+      "B": "Chuyển plan thành navigation/perception actions và state transitions.",
+      "C": "Structured plan + robot state",
+      "D": "Goals/actions",
+      "E": "Rule/state machine + semantic targets",
+      "F": "Robot Navigation",
+      "G": "ROS 2 node/actions",
+      "I": 3,
+      "J": "Semantic planner selects search zone/navigation goal.",
+      "K": "Semantic Planner",
+      "L": "Goal/state transition produced",
+      "M": "Robot Navigation"
+    },
+    {
+      "B": "SLAM/localization; Nav2/A* global plan; DWA/Pure Pursuit local baseline; PPO/SAC learned policy after the baseline.",
+      "C": "RGB-D/LiDAR + goal",
+      "D": "Velocity/control command",
+      "E": "Nav2; SLAM; A*; DWA/Pure Pursuit; PPO/SAC",
+      "F": "Autonomous Mobile Robot",
+      "G": "ROS 2 + Gazebo/Isaac Sim closed loop",
+      "I": 4,
+      "J": "Robot navigates while avoiding obstacles.",
+      "K": "Navigation + Control",
+      "L": "Reach search area without collision",
+      "M": "Autonomous Mobile Robot"
+    },
+    {
+      "B": "Tìm box/package candidate và estimate target pose.",
+      "C": "Camera/RGB-D",
+      "D": "Detections + 3D candidates",
+      "E": "Detector; depth; optional VLM grounding",
+      "F": "Edge Vision + Robot Navigation",
+      "G": "ROS 2 perception node",
+      "I": 5,
+      "J": "Perception detects box candidates and crops labels.",
+      "K": "Perception",
+      "L": "Candidate boxes localized",
+      "M": "Edge Vision"
+    },
+    {
+      "B": "Đọc nhãn và xác nhận đúng package AB123.",
+      "C": "Cropped package label",
+      "D": "Text + confidence + structured ID",
+      "E": "PaddleOCR/VLM; validation",
+      "F": "Vietnamese Document Intelligence",
+      "G": "Model service / ROS wrapper",
+      "I": 6,
+      "J": "OCR/VLM reads labels and matches AB123.",
+      "K": "OCR / Package ID",
+      "L": "Correct package ID confirmed",
+      "M": "Document Intelligence"
+    },
+    {
+      "B": "Thực thi movement, approach target và dừng an toàn trong simulation.",
+      "C": "Velocity/action command",
+      "D": "Robot state",
+      "E": "Controller + simulator interface",
+      "F": "Robot Navigation",
+      "G": "ROS 2 controller",
+      "I": 7,
+      "J": "Robot approaches target and reports location/result.",
+      "K": "Navigation + UI",
+      "L": "End-to-end task completes",
+      "M": "Warehouse Robot V1"
+    },
+    {
+      "B": "Theo dõi latency, episode, lỗi và health signal.",
+      "C": "Logs + sensor/runtime metrics",
+      "D": "Dashboard + alerts",
+      "E": "MQTT/time-series pipeline",
+      "F": "AIoT Predictive Maintenance",
+      "G": "MQTT + time-series DB",
+      "I": 8,
+      "J": "V2 picks package and delivers it to station B.",
+      "K": "Manipulation",
+      "L": "Pick-and-deliver succeeds",
+      "M": "VLA Robot"
+    },
+    {
+      "B": "Pick package và deliver tới station B.",
+      "C": "Camera + robot state + instruction",
+      "D": "Joint actions + gripper",
+      "E": "Scripted policy; BC MLP; ACT; SmolVLA",
+      "F": "Vision-Language-Action Robot",
+      "G": "Simulated arm policy"
+    },
+    {
+      "B": "Description",
+      "C": "Reused Asset",
+      "D": "From Project",
+      "E": "Interface",
+      "F": "Verification",
+      "G": "Why It Matters",
+      "I": "Release",
+      "J": "Scope",
+      "K": "Required Modules",
+      "L": "System Metrics",
+      "M": "Demo"
+    },
+    {
+      "B": "Dùng cùng pattern model service, config và benchmark.",
+      "C": "Async API; quantization; profiler",
+      "D": "Mini LLM Engine",
+      "E": "HTTP/gRPC or ROS wrapper",
+      "F": "Latency/throughput regression",
+      "G": "Giảm integration friction",
+      "I": "V1 — Find & Report",
+      "J": "Find package by ID, approach, report location.",
+      "K": "Planner; Navigation; Perception; OCR; Control",
+      "L": "Task success; ID accuracy; collision rate; path efficiency; completion time; module inference latency; robustness under domain randomization",
+      "M": "Warehouse search scenario video + UI"
+    },
+    {
+      "B": "Detector, crop/ROI và image preprocessing dùng lại.",
+      "C": "Vision pipeline",
+      "D": "Edge Vision",
+      "E": "ROS image topic/service",
+      "F": "Detection + system scenario",
+      "G": "Không tạo pipeline CV rời rạc",
+      "I": "V1.5 — Language + Monitoring",
+      "J": "Language-guided target and observability.",
+      "K": "V1 + VLM grounding + telemetry",
+      "L": "Generalization; collision rate; completion time; runtime errors; resource and inference-latency dashboard",
+      "M": "Natural-language command + monitoring dashboard"
+    },
+    {
+      "B": "Package label là use case cụ thể của Document Intelligence.",
+      "C": "OCR/VLM + validation",
+      "D": "Document AI",
+      "E": "Crop → structured ID",
+      "F": "Package ID accuracy",
+      "G": "Biến OCR thành robot capability",
+      "I": "V2 — Pick & Deliver",
+      "J": "Bring labeled package to station B.",
+      "K": "V1.5 + manipulation/VLA",
+      "L": "Pick-and-place success; contact violations; end-to-end success; completion time; action latency; robustness",
+      "M": "Mobile manipulation simulation"
+    },
+    {
+      "B": "Runtime logs và sensor health đi qua MQTT/time-series.",
+      "C": "Monitoring pipeline",
+      "D": "AIoT",
+      "E": "MQTT + dashboard",
+      "F": "Missing/error/latency checks",
+      "G": "Thể hiện vận hành end-to-end"
+    }
+  ],
+  "projectLifecycle": [
+    {
+      "B": "Problem definition",
+      "C": "Định nghĩa use case, input/output, constraint và tiêu chí thành công.",
+      "D": "Viết problem statement; xác định offline/online constraints; lập metric và acceptance gate.",
+      "E": "README scope; architecture sketch; metric contract.",
+      "F": "Markdown; issue tracker",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Dataset acquisition",
+      "C": "Có dữ liệu đủ đại diện và có provenance.",
+      "D": "Collect/public/synthetic; thiết kế schema và label; version raw data.",
+      "E": "Dataset card; raw/label manifest; license/source notes.",
+      "F": "DVC; object storage; labeling tool",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "EDA",
+      "C": "Hiểu distribution, lỗi nhãn, imbalance và data leakage.",
+      "D": "Visualize samples; thống kê class/sequence/document; kiểm tra chất lượng.",
+      "E": "EDA report; data quality findings; split rationale.",
+      "F": "Python; notebook; visualization",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Data pipeline",
+      "C": "Biến raw data thành input tái lập cho training/evaluation.",
+      "D": "Preprocess/augment; schema validation; deterministic split; caching.",
+      "E": "Reproducible pipeline; config; unit/data tests.",
+      "F": "PyTorch; OpenCV; DVC",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Baseline",
+      "C": "Tạo mốc đơn giản để biết cải tiến có ý nghĩa.",
+      "D": "Train/run baseline truyền thống hoặc model nhỏ; lưu config và kết quả.",
+      "E": "Baseline metrics; error examples; benchmark script.",
+      "F": "PyTorch; scikit-learn / baseline-specific tools",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Foundation model",
+      "C": "Chọn model nền phù hợp với task và resource.",
+      "D": "So sánh model size, license, modality, context/action interface và deploy target.",
+      "E": "Model selection note; zero/few-shot result; resource estimate.",
+      "F": "Hugging Face; model cards",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Fine-tuning",
+      "C": "Thích nghi model với dữ liệu/task riêng.",
+      "D": "SFT/LoRA/QLoRA, behavior cloning hoặc task-specific training; ablation.",
+      "E": "Training config; checkpoints/adapters; learning curves.",
+      "F": "PyTorch; Hugging Face; LeRobot",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Experiment tracking",
+      "C": "Theo dõi dataset, config, metric và artifact có thể tái lập.",
+      "D": "Log runs; version config/data/model; đặt naming convention.",
+      "E": "W&B/MLflow project; run comparison; artifact registry.",
+      "F": "Weights & Biases / MLflow; DVC",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Evaluation",
+      "C": "Đo quality, latency, robustness và failure modes đúng use case.",
+      "D": "Offline test; scenario/system test; error analysis; compare baselines.",
+      "E": "Evaluation report; confusion/error gallery; acceptance result.",
+      "F": "Task metrics; custom benchmark harness",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Optimization",
+      "C": "Giảm latency, memory, model size hoặc chi phí mà giữ chất lượng.",
+      "D": "Profile; quantize FP16/INT8/INT4; ONNX/TensorRT/ESP-DL; benchmark trade-off.",
+      "E": "Before/after table: accuracy, latency, throughput, memory, size.",
+      "F": "ONNX; TensorRT; ESP-DL; profiler",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Deployment",
+      "C": "Đưa model vào service, edge node hoặc ROS graph.",
+      "D": "Đóng gói API/node; Docker; config/secrets; integration test.",
+      "E": "Runnable service/container; API contract; deployment guide.",
+      "F": "FastAPI/gRPC; Docker; ROS 2; MQTT",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Monitoring",
+      "C": "Quan sát runtime, lỗi, drift và resource.",
+      "D": "Log request/episode; latency/error metrics; dashboard; sample failures.",
+      "E": "Dashboard; logs; alert conditions; model/version metadata.",
+      "F": "Time-series DB; dashboard; structured logging",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Demo",
+      "C": "Chứng minh end-to-end workflow rõ ràng cho người xem portfolio.",
+      "D": "Tạo UI/video/scenario; README reproduce; nêu limitation và next steps.",
+      "E": "Demo video/UI; diagrams; concise CV bullet; reproducibility steps.",
+      "F": "Streamlit; video capture; GitHub README",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: traditional baseline",
+      "C": "Có baseline cổ điển làm mốc trước learned policy.",
+      "D": "Dùng planner/controller truyền thống phù hợp: Nav2, A*, DWA, Pure Pursuit hoặc scripted policy.",
+      "E": "Baseline config; trajectory/video; success, collision, path/time metrics.",
+      "F": "ROS 2; Nav2; simulator; scripted policy",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: learned policy",
+      "C": "Huấn luyện policy học máy sau khi baseline đã ổn định.",
+      "D": "PPO/SAC cho navigation/control hoặc Behavior Cloning/ACT/SmolVLA cho manipulation.",
+      "E": "Training config; checkpoints; comparison với traditional baseline.",
+      "F": "PyTorch; Isaac Lab; LeRobot",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: evaluation",
+      "C": "Đánh giá policy và hệ thống bằng metric đúng task.",
+      "D": "Đo success rate, collision rate, path efficiency, task completion time và inference latency.",
+      "E": "Scenario benchmark; failure taxonomy; acceptance report.",
+      "F": "Custom benchmark harness; ROS bag/logs",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: domain randomization",
+      "C": "Kiểm tra robustness trước thay đổi môi trường và dynamics.",
+      "D": "Randomize lighting, texture, camera pose, sensor noise, friction, mass, object pose và map layout.",
+      "E": "Randomization config; robustness curves; worst-case failures.",
+      "F": "Isaac Lab/Isaac Sim; Gazebo",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: inference optimization",
+      "C": "Đạt latency và resource budget của control loop.",
+      "D": "Profile sensor-to-action path; tối ưu model/runtime; benchmark precision và batching phù hợp.",
+      "E": "P50/P95 latency; throughput; VRAM/RAM; quality trade-off.",
+      "F": "ONNX; TensorRT; profiler",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: closed-loop simulation",
+      "C": "Chứng minh policy chạy ổn định trong vòng điều khiển khép kín.",
+      "D": "Chạy nhiều episode end-to-end; inject delay/noise/dropout; log recovery và safety violations.",
+      "E": "Episode suite; replay video; regression report.",
+      "F": "ROS 2; simulator; logging/replay",
+      "G": "Chưa bắt đầu"
+    },
+    {
+      "B": "Robotics: Sim-to-Real Readiness",
+      "C": "Ghi rõ mức sẵn sàng dù chưa triển khai robot thật.",
+      "D": "Review calibration, actuator limits, latency, communication, safety, friction/mass mismatch và sensor noise.",
+      "E": "Readiness checklist; gap/risk register; optional hardware experiment plan.",
+      "F": "Calibration tools; ROS diagnostics",
+      "G": "Chưa bắt đầu"
+    }
+  ],
+  "skillMatrix": [
+    {
+      "B": 3,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "G": 1,
+      "H": 0,
+      "I": "Foundation model + inference systems"
+    },
+    {
+      "B": 2,
+      "C": 2,
+      "D": 3,
+      "E": 0,
+      "F": 0,
+      "G": 1,
+      "H": 0,
+      "I": "OCR/VLM structured extraction"
+    },
+    {
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 2,
+      "F": 2,
+      "G": 0,
+      "H": 0,
+      "I": "Embodied multimodal manipulation"
+    },
+    {
+      "B": 2,
+      "C": 3,
+      "D": 3,
+      "E": 2,
+      "F": 3,
+      "G": 1,
+      "H": 2,
+      "I": "Integrated multimodal robotics"
+    }
+  ],
+  "glossary": [
+    [
+      "Project / P0–P5",
+      "Một chặng tạo ra sản phẩm chạy được. P0 là nền tảng; P1 navigation; P2 perception; P3 tích hợp warehouse; P4 manipulation; P5 portfolio."
+    ],
+    [
+      "Task",
+      "Một đầu việc có ID, giờ dự kiến, hướng dẫn và đầu ra. Tiến độ chung đếm task trong phạm vi đã chọn."
+    ],
+    [
+      "Mini-lab",
+      "Bài thực hành bổ sung thuật toán hoặc kỹ năng cho task. Chỉ cộng giờ khi chọn; có ID nguồn đã hợp nhất-L…, nguồn đã hợp nhất-U…, nguồn đã hợp nhất-E… hoặc nguồn đã hợp nhất-R…."
+    ],
+    [
+      "Evidence",
+      "Bằng chứng bạn đã làm được: link repo/commit, lệnh chạy, log, test hoặc báo cáo. Có thể dán đường dẫn file vào ghi chú nếu chưa có URL."
+    ],
+    [
+      "Gate / milestone",
+      "Mốc kiểm tra một release. Đọc protocol, chạy đánh giá, ghi kết quả và tự xác nhận. Hoàn thành task không tự làm gate đạt."
+    ],
+    [
+      "Baseline",
+      "Phương pháp hoặc cấu hình gốc dùng để so sánh. Giữ cùng data split và protocol để so công bằng."
+    ],
+    [
+      "Ablation",
+      "Thay một yếu tố mỗi lần để biết thành phần nào tạo ra khác biệt."
+    ],
+    [
+      "ID / OOD",
+      "In-distribution: tình huống giống miền dữ liệu phát triển. Out-of-distribution: tình huống khác miền để kiểm tra khả năng tổng quát."
+    ],
+    [
+      "Seed / split",
+      "Seed khởi tạo ngẫu nhiên; split chia train/validation/test. Ghi lại để tái lập và tránh dùng test để tuning."
+    ],
+    [
+      "R1–R6",
+      "Đọc câu hỏi → phân tích toán/hệ thống → code lõi → reproduce baseline → ablation/stress test → tích hợp."
+    ],
+    [
+      "L0–L4",
+      "Thang tự đánh giá gợi ý: L0 chưa học; L1 giải thích khái niệm; L2 làm theo ví dụ; L3 tự triển khai/debug; L4 so sánh phương pháp và phân tích giới hạn. Chọn “Chưa đánh giá” nếu chưa có bằng chứng."
+    ],
+    [
+      "Ma trận 0–3",
+      "Mức liên quan của một kỹ năng với project: 0 không trọng tâm; 1 có dùng; 2 quan trọng; 3 trọng tâm sâu. Khác với mức thành thạo L0–L4."
+    ],
+    [
+      "TF / SE(3) / FK",
+      "TF là quan hệ coordinate frames; SE(3) biểu diễn rigid transform 3D; forward kinematics (FK) tính pose từ cấu hình khớp."
+    ],
+    [
+      "Ước tính thời gian",
+      "Tổng giờ các task đã chọn × (1 + dự phòng) ÷ giờ mỗi tuần. Giờ course đã nằm trong task. Giờ thực tế do bạn ghi riêng."
+    ]
+  ],
+  "sourceCoverage": [
+    {
+      "name": "Tong quan",
+      "rows": 21,
+      "retained": true
+    },
+    {
+      "name": "Lo trinh",
+      "rows": 26,
+      "retained": true
+    },
+    {
+      "name": "Cong viec",
+      "rows": 34,
+      "retained": true
+    },
+    {
+      "name": "Khoa hoc",
+      "rows": 13,
+      "retained": true
+    },
+    {
+      "name": "JD va nang luc",
+      "rows": 15,
+      "retained": true
+    },
+    {
+      "name": "Mapping cu",
+      "rows": 15,
+      "retained": true
+    },
+    {
+      "name": "Danh gia",
+      "rows": 16,
+      "retained": true
+    },
+    {
+      "name": "Ung tuyen",
+      "rows": 23,
+      "retained": true
+    },
+    {
+      "name": "START.HERE",
+      "rows": 24,
+      "retained": true
+    },
+    {
+      "name": "Mo rong",
+      "rows": 27,
+      "retained": true
+    },
+    {
+      "name": "Huong dan",
+      "rows": 34,
+      "retained": true
+    },
+    {
+      "name": "Du an hop nhat",
+      "rows": 164,
+      "retained": true
+    },
+    {
+      "name": "v2 Portfolio Summary",
+      "rows": 13,
+      "retained": true
+    },
+    {
+      "name": "v2 E2E Checklist",
+      "rows": 25,
+      "retained": true
+    },
+    {
+      "name": "v2 Roadmap",
+      "rows": 24,
+      "retained": true
+    },
+    {
+      "name": "v2 Skill Matrix",
+      "rows": 13,
+      "retained": true
+    },
+    {
+      "name": "v2 Flagship Architecture",
+      "rows": 20,
+      "retained": true
+    },
+    {
+      "name": "V4 Tong quan",
+      "rows": 14,
+      "retained": true
+    },
+    {
+      "name": "V4 Gia dinh",
+      "rows": 21,
+      "retained": true
+    },
+    {
+      "name": "V4 Nhanh nghe",
+      "rows": 9,
+      "retained": true
+    },
+    {
+      "name": "V4 Tien quyet",
+      "rows": 15,
+      "retained": true
+    },
+    {
+      "name": "V4 Hoc lieu",
+      "rows": 15,
+      "retained": true
+    },
+    {
+      "name": "V4 Paper",
+      "rows": 16,
+      "retained": true
+    },
+    {
+      "name": "V4 R1-R6",
+      "rows": 9,
+      "retained": true
+    },
+    {
+      "name": "V4 Mini labs",
+      "rows": 19,
+      "retained": true
+    },
+    {
+      "name": "V4 Gate",
+      "rows": 16,
+      "retained": true
+    },
+    {
+      "name": "V4 Tien do",
+      "rows": 33,
+      "retained": true
+    },
+    {
+      "name": "V4 Thi nghiem",
+      "rows": 43,
+      "retained": true
+    }
+  ],
+  "projectCP": {
+    "P0": "CP01",
+    "P1": "CP02",
+    "P2": "CP05",
+    "P3": "CP08",
+    "P4": "CP10",
+    "U0": "CP15",
+    "V0": "CP12",
+    "U1": "CP17"
+  },
+  "sha256": "beb89c05c28cb3c1efbddf55fa0704b240411e14d30bddbc2413b27934c6d628"
+}
