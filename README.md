@@ -81,3 +81,5 @@ TEST_BASE_URL=http://127.0.0.1:4187/ node scripts/browser-smoke.mjs
 ```
 
 Nếu Playwright ở môi trường dùng chung, đặt `PLAYWRIGHT_MODULE` tới `playwright/index.mjs`. Có thể đặt `CHROME_PATH` nếu Chrome không ở `/usr/bin/google-chrome`. Script kiểm tra 15 route, reload, profile/checklist, JSON export/import cũ và file sai, preview/apply, tìm thuật ngữ và mobile 390px. Chạy trên bản local vì script tạo trạng thái thử và kiểm tra thao tác ghi.
+
+Build tự tạo mã phiên bản từ nội dung assets và gắn vào URL CSS/JavaScript cùng mọi module import. Điều này giúp tránh trộn các file cũ/mới từ cache khi cập nhật Pages. Nếu tab đã mở trước khi deploy, tải lại trang để nhận HTML mới; không cần xóa dữ liệu trang web.

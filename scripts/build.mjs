@@ -1,4 +1,5 @@
-import {cpSync,copyFileSync,mkdirSync,rmSync,writeFileSync} from 'node:fs';
+import {cpSync,mkdirSync,rmSync,writeFileSync,readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {dirname,join} from 'node:path';
@@ -9,7 +10,14 @@ for(const file of ['app.js','model.mjs','learning.mjs','guided-content.mjs','gui
 execFileSync(process.execPath,[join(root,'scripts/verify-guided.mjs')],{stdio:'inherit'});
 const dist=join(root,'dist');
 rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-for(const file of ['index.html','styles.css','app.js','model.mjs','learning.mjs','guided-content.mjs','guided-ui.mjs'])copyFileSync(join(root,file),join(dist,file));
+const assets=['styles.css','app.js','model.mjs','learning.mjs','guided-content.mjs','guided-ui.mjs'];
+const revision=createHash('sha256').update(assets.map(file=>readFileSync(join(root,file),'utf8')).join('\n')).digest('hex').slice(0,12);
+for(const file of assets){let content=readFileSync(join(root,file),'utf8');if(file.endsWith('.js')||file.endsWith('.mjs'))content=content.replace(/from (['"])(\.\/[^'"]+\.mjs)\1/g,(_,quote,path)=>`from ${quote}${path}?v=${revision}${quote}`);writeFileSync(join(dist,file),content)}
+const html=readFileSync(join(root,'index.html'),'utf8').replace('./styles.css',`./styles.css?v=${revision}`).replace('./app.js',`./app.js?v=${revision}`);
+writeFileSync(join(dist,'index.html'),html);
+// Every imported module must point to the same release, preventing stale-cache mixtures.
+for(const file of assets.filter(f=>f.endsWith('.mjs')||f.endsWith('.js'))){const imports=[...readFileSync(join(dist,file),'utf8').matchAll(/from ['"]\.\/([^'"]+)['"]/g)];for(const [,path] of imports)if(!path.endsWith(`?v=${revision}`))throw new Error(`Unversioned module in ${file}: ${path}`)}
+console.log(`Asset revision: ${revision}`);
 cpSync(join(root,'data'),join(dist,'data'),{recursive:true});
 writeFileSync(join(dist,'.nojekyll'),'');
 console.log(`Built static site: ${dist}`);
