@@ -1,4 +1,4 @@
-import {cpSync,copyFileSync,mkdirSync,rmSync} from 'node:fs';
+import {cpSync,copyFileSync,mkdirSync,rmSync,writeFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {dirname,join} from 'node:path';
@@ -10,4 +10,5 @@ const dist=join(root,'dist');
 rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
 for(const file of ['index.html','styles.css','app.js','model.mjs'])copyFileSync(join(root,file),join(dist,file));
 cpSync(join(root,'data'),join(dist,'data'),{recursive:true});
+writeFileSync(join(dist,'.nojekyll'),'');
 console.log(`Built static site: ${dist}`);

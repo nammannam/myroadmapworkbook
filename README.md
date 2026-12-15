@@ -20,6 +20,14 @@ npm run build
 
 Build tạo `dist/` để đưa lên static hosting. Không cần dịch vụ ngoài. Kiểm tra dữ liệu xác nhận 28 sheet, 717 hàng, checksum workbook, các ID task, mặc định 0 công việc hoàn thành và công thức tính giờ theo lựa chọn.
 
+## Đưa lên GitHub Pages
+
+Repository có workflow `.github/workflows/deploy-pages.yml`. Sau khi đẩy nhánh `main` lên GitHub, vào **Settings → Pages → Build and deployment → Source: GitHub Actions**. Workflow chạy `npm test`, `npm run build`, tải `dist/` và deploy. Có thể chạy lại bằng **Actions → Deploy Roadmap Studio to GitHub Pages → Run workflow**.
+
+Website dùng đường dẫn tương đối và hash route, nên chạy được dưới URL dạng `https://<username>.github.io/<repository>/`. `dist/` được tạo tự động và không cần commit. Nếu tài khoản GitHub Free, repository cần public để dùng Pages.
+
+**Lưu ý khi chuyển từ local:** tiến độ trong `localStorage` tại `127.0.0.1` không tự chuyển sang domain `github.io`. Trước khi đổi, xuất bản sao lưu JSON bằng nút tải; tại Pages, mở “Workbook gốc” → “Nhập bản sao lưu”. GitHub Pages sẽ công khai website và workbook đi kèm theo quyền truy cập của Pages/repository.
+
 ## Dữ liệu và tiến độ
 
 - `data/Robotics_PhysicalAI_Portfolio_Roadmap_v4.xlsx` là bản workbook nguyên gốc.
